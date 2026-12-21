@@ -1,0 +1,54 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+    method: GET
+    uri: http://localhost:8042/api/dcim/devices/?brief=1&limit=30&name__empty=True&offset=0
+  response:
+    body:
+      string: '{"count":22,"next":null,"previous":null,"results":[{"id":74,"url":"http://localhost:8042/api/dcim/devices/74/","display":"Panduit
+        48-Port Patch Panel (74)","name":null,"description":""},{"id":75,"url":"http://localhost:8042/api/dcim/devices/75/","display":"Panduit
+        48-Port Patch Panel (75)","name":null,"description":""},{"id":76,"url":"http://localhost:8042/api/dcim/devices/76/","display":"Panduit
+        48-Port Patch Panel (76)","name":null,"description":""},{"id":77,"url":"http://localhost:8042/api/dcim/devices/77/","display":"Panduit
+        48-Port Patch Panel (77)","name":null,"description":""},{"id":78,"url":"http://localhost:8042/api/dcim/devices/78/","display":"Panduit
+        48-Port Patch Panel (78)","name":null,"description":""},{"id":79,"url":"http://localhost:8042/api/dcim/devices/79/","display":"Panduit
+        48-Port Patch Panel (79)","name":null,"description":""},{"id":80,"url":"http://localhost:8042/api/dcim/devices/80/","display":"Panduit
+        48-Port Patch Panel (80)","name":null,"description":""},{"id":81,"url":"http://localhost:8042/api/dcim/devices/81/","display":"Panduit
+        48-Port Patch Panel (81)","name":null,"description":""},{"id":82,"url":"http://localhost:8042/api/dcim/devices/82/","display":"Panduit
+        48-Port Patch Panel (82)","name":null,"description":""},{"id":83,"url":"http://localhost:8042/api/dcim/devices/83/","display":"Panduit
+        48-Port Patch Panel (83)","name":null,"description":""},{"id":84,"url":"http://localhost:8042/api/dcim/devices/84/","display":"Panduit
+        48-Port Patch Panel (84)","name":null,"description":""},{"id":85,"url":"http://localhost:8042/api/dcim/devices/85/","display":"Panduit
+        48-Port Patch Panel (85)","name":null,"description":""},{"id":86,"url":"http://localhost:8042/api/dcim/devices/86/","display":"Panduit
+        48-Port Patch Panel (86)","name":null,"description":""},{"id":98,"url":"http://localhost:8042/api/dcim/devices/98/","display":"r105-torsw:1","name":null,"description":""},{"id":99,"url":"http://localhost:8042/api/dcim/devices/99/","display":"r105-torsw:2","name":null,"description":""},{"id":100,"url":"http://localhost:8042/api/dcim/devices/100/","display":"r106-torsw:1","name":null,"description":""},{"id":101,"url":"http://localhost:8042/api/dcim/devices/101/","display":"r106-torsw:2","name":null,"description":""},{"id":102,"url":"http://localhost:8042/api/dcim/devices/102/","display":"r107-torsw:1","name":null,"description":""},{"id":103,"url":"http://localhost:8042/api/dcim/devices/103/","display":"r107-torsw:2","name":null,"description":""},{"id":104,"url":"http://localhost:8042/api/dcim/devices/104/","display":"r108-torsw:1","name":null,"description":""},{"id":105,"url":"http://localhost:8042/api/dcim/devices/105/","display":"r108-torsw:2","name":null,"description":""},{"id":106,"url":"http://localhost:8042/api/dcim/devices/106/","display":"Lenovo
+        Flex system (106)","name":null,"description":""}]}'
+    headers:
+      Allow:
+      - GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS
+      Content-Language:
+      - en
+      Content-Length:
+      - '2868'
+      Content-Type:
+      - application/json
+      Cross-Origin-Opener-Policy:
+      - same-origin
+      Referrer-Policy:
+      - same-origin
+      Server:
+      - Unit/1.34.1
+      Vary:
+      - HX-Request, Accept-Language, Cookie, origin
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+    status:
+      code: 200
+      message: OK
+version: 1

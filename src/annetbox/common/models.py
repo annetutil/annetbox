@@ -229,6 +229,7 @@ _InterfaceT = TypeVar("_InterfaceT", bound=Interface[Any, Any])
 
 @dataclass
 class NetboxDevice(Entity, Generic[_InterfaceT, _DeviceIPT]):
+    name: str | None  # a device may have no name
     url: str
 
     display: str

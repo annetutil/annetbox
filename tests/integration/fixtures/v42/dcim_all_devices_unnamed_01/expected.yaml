@@ -1,0 +1,1325 @@
+# AUTO-GENERATED - DO NOT EDIT
+# This file is generated from definitions.yaml
+# To regenerate: python -m tests.integration.generate_fixtures
+
+definition:
+  id: dcim_all_devices_unnamed_01
+  method: dcim_all_devices
+  args:
+    name__empty: true
+    limit: 30
+call:
+  client_call: dcim_all_devices
+  client_call_args: []
+  client_call_kwargs:
+    name__empty: true
+    limit: 30
+output: !!python/object:annetbox.base.models.PagingResponse
+  next: null
+  previous: null
+  count: 22
+  results:
+  - !!python/object:annetbox.v42.models.Device
+    id: 74
+    name: null
+    display: Panduit 48-Port Patch Panel (74)
+    url: http://localhost:8042/api/dcim/devices/74/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 10
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 12
+        name: Panduit
+        display: Panduit
+        url: http://localhost:8042/api/dcim/manufacturers/12/
+        slug: panduit
+      model: 48-Port Patch Panel
+      slug: 48-port-patch-panel
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 6
+      name: Patch Panel
+      display: Patch Panel
+      url: http://localhost:8042/api/dcim/device-roles/6/
+      slug: patch-panel
+    tenant: null
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 2
+      name: DM-Akron
+      display: DM-Akron
+      url: http://localhost:8042/api/dcim/sites/2/
+      slug: dm-akron
+    location: null
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 1
+      name: Comms closet
+      display: Comms closet
+      url: http://localhost:8042/api/dcim/racks/1/
+    position: 11.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: front
+      label: Front
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2020-12-30 00:00:00+00:00
+    last_updated: 2020-12-30 20:44:53.681000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 75
+    name: null
+    display: Panduit 48-Port Patch Panel (75)
+    url: http://localhost:8042/api/dcim/devices/75/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 10
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 12
+        name: Panduit
+        display: Panduit
+        url: http://localhost:8042/api/dcim/manufacturers/12/
+        slug: panduit
+      model: 48-Port Patch Panel
+      slug: 48-port-patch-panel
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 6
+      name: Patch Panel
+      display: Patch Panel
+      url: http://localhost:8042/api/dcim/device-roles/6/
+      slug: patch-panel
+    tenant: null
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 3
+      name: DM-Albany
+      display: DM-Albany
+      url: http://localhost:8042/api/dcim/sites/3/
+      slug: dm-albany
+    location: null
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 2
+      name: Comms closet
+      display: Comms closet
+      url: http://localhost:8042/api/dcim/racks/2/
+    position: 11.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: front
+      label: Front
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2020-12-30 00:00:00+00:00
+    last_updated: 2020-12-30 20:44:53.808000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 76
+    name: null
+    display: Panduit 48-Port Patch Panel (76)
+    url: http://localhost:8042/api/dcim/devices/76/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 10
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 12
+        name: Panduit
+        display: Panduit
+        url: http://localhost:8042/api/dcim/manufacturers/12/
+        slug: panduit
+      model: 48-Port Patch Panel
+      slug: 48-port-patch-panel
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 6
+      name: Patch Panel
+      display: Patch Panel
+      url: http://localhost:8042/api/dcim/device-roles/6/
+      slug: patch-panel
+    tenant: null
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 4
+      name: DM-Binghamton
+      display: DM-Binghamton
+      url: http://localhost:8042/api/dcim/sites/4/
+      slug: dm-binghamton
+    location: null
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 3
+      name: Comms closet
+      display: Comms closet
+      url: http://localhost:8042/api/dcim/racks/3/
+    position: 11.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: front
+      label: Front
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2020-12-30 00:00:00+00:00
+    last_updated: 2020-12-30 20:44:53.932000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 77
+    name: null
+    display: Panduit 48-Port Patch Panel (77)
+    url: http://localhost:8042/api/dcim/devices/77/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 10
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 12
+        name: Panduit
+        display: Panduit
+        url: http://localhost:8042/api/dcim/manufacturers/12/
+        slug: panduit
+      model: 48-Port Patch Panel
+      slug: 48-port-patch-panel
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 6
+      name: Patch Panel
+      display: Patch Panel
+      url: http://localhost:8042/api/dcim/device-roles/6/
+      slug: patch-panel
+    tenant: null
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 5
+      name: DM-Buffalo
+      display: DM-Buffalo
+      url: http://localhost:8042/api/dcim/sites/5/
+      slug: dm-buffalo
+    location: null
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 4
+      name: Comms closet
+      display: Comms closet
+      url: http://localhost:8042/api/dcim/racks/4/
+    position: 11.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: front
+      label: Front
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2020-12-30 00:00:00+00:00
+    last_updated: 2020-12-30 20:44:54.054000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 78
+    name: null
+    display: Panduit 48-Port Patch Panel (78)
+    url: http://localhost:8042/api/dcim/devices/78/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 10
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 12
+        name: Panduit
+        display: Panduit
+        url: http://localhost:8042/api/dcim/manufacturers/12/
+        slug: panduit
+      model: 48-Port Patch Panel
+      slug: 48-port-patch-panel
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 6
+      name: Patch Panel
+      display: Patch Panel
+      url: http://localhost:8042/api/dcim/device-roles/6/
+      slug: patch-panel
+    tenant: null
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 6
+      name: DM-Camden
+      display: DM-Camden
+      url: http://localhost:8042/api/dcim/sites/6/
+      slug: dm-camden
+    location: null
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 5
+      name: Comms closet
+      display: Comms closet
+      url: http://localhost:8042/api/dcim/racks/5/
+    position: 11.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: front
+      label: Front
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2020-12-30 00:00:00+00:00
+    last_updated: 2020-12-30 20:44:54.176000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 79
+    name: null
+    display: Panduit 48-Port Patch Panel (79)
+    url: http://localhost:8042/api/dcim/devices/79/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 10
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 12
+        name: Panduit
+        display: Panduit
+        url: http://localhost:8042/api/dcim/manufacturers/12/
+        slug: panduit
+      model: 48-Port Patch Panel
+      slug: 48-port-patch-panel
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 6
+      name: Patch Panel
+      display: Patch Panel
+      url: http://localhost:8042/api/dcim/device-roles/6/
+      slug: patch-panel
+    tenant: null
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 7
+      name: DM-Nashua
+      display: DM-Nashua
+      url: http://localhost:8042/api/dcim/sites/7/
+      slug: dm-nashua
+    location: null
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 6
+      name: Comms closet
+      display: Comms closet
+      url: http://localhost:8042/api/dcim/racks/6/
+    position: 11.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: front
+      label: Front
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2020-12-30 00:00:00+00:00
+    last_updated: 2020-12-30 20:44:54.297000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 80
+    name: null
+    display: Panduit 48-Port Patch Panel (80)
+    url: http://localhost:8042/api/dcim/devices/80/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 10
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 12
+        name: Panduit
+        display: Panduit
+        url: http://localhost:8042/api/dcim/manufacturers/12/
+        slug: panduit
+      model: 48-Port Patch Panel
+      slug: 48-port-patch-panel
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 6
+      name: Patch Panel
+      display: Patch Panel
+      url: http://localhost:8042/api/dcim/device-roles/6/
+      slug: patch-panel
+    tenant: null
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 8
+      name: DM-Pittsfield
+      display: DM-Pittsfield
+      url: http://localhost:8042/api/dcim/sites/8/
+      slug: dm-pittsfield
+    location: null
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 7
+      name: Comms closet
+      display: Comms closet
+      url: http://localhost:8042/api/dcim/racks/7/
+    position: 11.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: front
+      label: Front
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2020-12-30 00:00:00+00:00
+    last_updated: 2020-12-30 20:44:54.419000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 81
+    name: null
+    display: Panduit 48-Port Patch Panel (81)
+    url: http://localhost:8042/api/dcim/devices/81/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 10
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 12
+        name: Panduit
+        display: Panduit
+        url: http://localhost:8042/api/dcim/manufacturers/12/
+        slug: panduit
+      model: 48-Port Patch Panel
+      slug: 48-port-patch-panel
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 6
+      name: Patch Panel
+      display: Patch Panel
+      url: http://localhost:8042/api/dcim/device-roles/6/
+      slug: patch-panel
+    tenant: null
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 9
+      name: DM-Rochester
+      display: DM-Rochester
+      url: http://localhost:8042/api/dcim/sites/9/
+      slug: dm-rochester
+    location: null
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 8
+      name: Comms closet
+      display: Comms closet
+      url: http://localhost:8042/api/dcim/racks/8/
+    position: 11.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: front
+      label: Front
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2020-12-30 00:00:00+00:00
+    last_updated: 2020-12-30 20:44:54.541000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 82
+    name: null
+    display: Panduit 48-Port Patch Panel (82)
+    url: http://localhost:8042/api/dcim/devices/82/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 10
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 12
+        name: Panduit
+        display: Panduit
+        url: http://localhost:8042/api/dcim/manufacturers/12/
+        slug: panduit
+      model: 48-Port Patch Panel
+      slug: 48-port-patch-panel
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 6
+      name: Patch Panel
+      display: Patch Panel
+      url: http://localhost:8042/api/dcim/device-roles/6/
+      slug: patch-panel
+    tenant: null
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 10
+      name: DM-Scranton
+      display: DM-Scranton
+      url: http://localhost:8042/api/dcim/sites/10/
+      slug: dm-scranton
+    location: null
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 9
+      name: Comms closet
+      display: Comms closet
+      url: http://localhost:8042/api/dcim/racks/9/
+    position: 11.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: front
+      label: Front
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2020-12-30 00:00:00+00:00
+    last_updated: 2020-12-30 20:44:54.661000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 83
+    name: null
+    display: Panduit 48-Port Patch Panel (83)
+    url: http://localhost:8042/api/dcim/devices/83/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 10
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 12
+        name: Panduit
+        display: Panduit
+        url: http://localhost:8042/api/dcim/manufacturers/12/
+        slug: panduit
+      model: 48-Port Patch Panel
+      slug: 48-port-patch-panel
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 6
+      name: Patch Panel
+      display: Patch Panel
+      url: http://localhost:8042/api/dcim/device-roles/6/
+      slug: patch-panel
+    tenant: null
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 11
+      name: DM-Stamford
+      display: DM-Stamford
+      url: http://localhost:8042/api/dcim/sites/11/
+      slug: dm-stamford
+    location: null
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 10
+      name: Comms closet
+      display: Comms closet
+      url: http://localhost:8042/api/dcim/racks/10/
+    position: 11.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: front
+      label: Front
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2020-12-30 00:00:00+00:00
+    last_updated: 2020-12-30 20:44:54.785000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 84
+    name: null
+    display: Panduit 48-Port Patch Panel (84)
+    url: http://localhost:8042/api/dcim/devices/84/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 10
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 12
+        name: Panduit
+        display: Panduit
+        url: http://localhost:8042/api/dcim/manufacturers/12/
+        slug: panduit
+      model: 48-Port Patch Panel
+      slug: 48-port-patch-panel
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 6
+      name: Patch Panel
+      display: Patch Panel
+      url: http://localhost:8042/api/dcim/device-roles/6/
+      slug: patch-panel
+    tenant: null
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 12
+      name: DM-Syracuse
+      display: DM-Syracuse
+      url: http://localhost:8042/api/dcim/sites/12/
+      slug: dm-syracuse
+    location: null
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 11
+      name: Comms closet
+      display: Comms closet
+      url: http://localhost:8042/api/dcim/racks/11/
+    position: 11.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: front
+      label: Front
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2020-12-30 00:00:00+00:00
+    last_updated: 2020-12-30 20:44:54.912000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 85
+    name: null
+    display: Panduit 48-Port Patch Panel (85)
+    url: http://localhost:8042/api/dcim/devices/85/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 10
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 12
+        name: Panduit
+        display: Panduit
+        url: http://localhost:8042/api/dcim/manufacturers/12/
+        slug: panduit
+      model: 48-Port Patch Panel
+      slug: 48-port-patch-panel
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 6
+      name: Patch Panel
+      display: Patch Panel
+      url: http://localhost:8042/api/dcim/device-roles/6/
+      slug: patch-panel
+    tenant: null
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 13
+      name: DM-Utica
+      display: DM-Utica
+      url: http://localhost:8042/api/dcim/sites/13/
+      slug: dm-utica
+    location: null
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 12
+      name: Comms closet
+      display: Comms closet
+      url: http://localhost:8042/api/dcim/racks/12/
+    position: 11.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: front
+      label: Front
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2020-12-30 00:00:00+00:00
+    last_updated: 2020-12-30 20:44:55.035000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 86
+    name: null
+    display: Panduit 48-Port Patch Panel (86)
+    url: http://localhost:8042/api/dcim/devices/86/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 10
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 12
+        name: Panduit
+        display: Panduit
+        url: http://localhost:8042/api/dcim/manufacturers/12/
+        slug: panduit
+      model: 48-Port Patch Panel
+      slug: 48-port-patch-panel
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 6
+      name: Patch Panel
+      display: Patch Panel
+      url: http://localhost:8042/api/dcim/device-roles/6/
+      slug: patch-panel
+    tenant: null
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 14
+      name: DM-Yonkers
+      display: DM-Yonkers
+      url: http://localhost:8042/api/dcim/sites/14/
+      slug: dm-yonkers
+    location: null
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 13
+      name: Comms closet
+      display: Comms closet
+      url: http://localhost:8042/api/dcim/racks/13/
+    position: 11.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: front
+      label: Front
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2020-12-30 00:00:00+00:00
+    last_updated: 2020-12-30 20:44:55.158000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 98
+    name: null
+    display: r105-torsw:1
+    url: http://localhost:8042/api/dcim/devices/98/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 5
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 7
+        name: Juniper
+        display: Juniper
+        url: http://localhost:8042/api/dcim/manufacturers/7/
+        slug: juniper
+      model: QFX5100-48T-6Q
+      slug: qfx5100-48t-6q
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 9
+      name: ToR Switch
+      display: ToR Switch
+      url: http://localhost:8042/api/dcim/device-roles/9/
+      slug: tor-switch
+    tenant: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 13
+      name: NC State University
+      display: NC State University
+      url: http://localhost:8042/api/tenancy/tenants/13/
+      slug: nc-state
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 21
+      name: MDF
+      display: MDF
+      url: http://localhost:8042/api/dcim/sites/21/
+      slug: ncsu-065
+    location: !!python/object:annetbox.v42.models.LocationBrief
+      id: 1
+      name: Row 1
+      display: Row 1
+      url: http://localhost:8042/api/dcim/locations/1/
+      slug: row-1
+      description: ''
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 18
+      name: R105
+      display: R105
+      url: http://localhost:8042/api/dcim/racks/18/
+    position: 26.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: rear
+      label: Rear
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2021-12-30 00:00:00+00:00
+    last_updated: 2023-12-29 15:45:09.994269+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 99
+    name: null
+    display: r105-torsw:2
+    url: http://localhost:8042/api/dcim/devices/99/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 5
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 7
+        name: Juniper
+        display: Juniper
+        url: http://localhost:8042/api/dcim/manufacturers/7/
+        slug: juniper
+      model: QFX5100-48T-6Q
+      slug: qfx5100-48t-6q
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 9
+      name: ToR Switch
+      display: ToR Switch
+      url: http://localhost:8042/api/dcim/device-roles/9/
+      slug: tor-switch
+    tenant: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 13
+      name: NC State University
+      display: NC State University
+      url: http://localhost:8042/api/tenancy/tenants/13/
+      slug: nc-state
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 21
+      name: MDF
+      display: MDF
+      url: http://localhost:8042/api/dcim/sites/21/
+      slug: ncsu-065
+    location: !!python/object:annetbox.v42.models.LocationBrief
+      id: 1
+      name: Row 1
+      display: Row 1
+      url: http://localhost:8042/api/dcim/locations/1/
+      slug: row-1
+      description: ''
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 18
+      name: R105
+      display: R105
+      url: http://localhost:8042/api/dcim/racks/18/
+    position: 25.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: rear
+      label: Rear
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2021-12-30 00:00:00+00:00
+    last_updated: 2021-12-30 16:16:55.811000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 100
+    name: null
+    display: r106-torsw:1
+    url: http://localhost:8042/api/dcim/devices/100/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 5
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 7
+        name: Juniper
+        display: Juniper
+        url: http://localhost:8042/api/dcim/manufacturers/7/
+        slug: juniper
+      model: QFX5100-48T-6Q
+      slug: qfx5100-48t-6q
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 9
+      name: ToR Switch
+      display: ToR Switch
+      url: http://localhost:8042/api/dcim/device-roles/9/
+      slug: tor-switch
+    tenant: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 13
+      name: NC State University
+      display: NC State University
+      url: http://localhost:8042/api/tenancy/tenants/13/
+      slug: nc-state
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 21
+      name: MDF
+      display: MDF
+      url: http://localhost:8042/api/dcim/sites/21/
+      slug: ncsu-065
+    location: !!python/object:annetbox.v42.models.LocationBrief
+      id: 1
+      name: Row 1
+      display: Row 1
+      url: http://localhost:8042/api/dcim/locations/1/
+      slug: row-1
+      description: ''
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 19
+      name: R106
+      display: R106
+      url: http://localhost:8042/api/dcim/racks/19/
+    position: 26.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: rear
+      label: Rear
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2021-12-30 00:00:00+00:00
+    last_updated: 2023-12-29 15:45:09.997915+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 101
+    name: null
+    display: r106-torsw:2
+    url: http://localhost:8042/api/dcim/devices/101/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 5
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 7
+        name: Juniper
+        display: Juniper
+        url: http://localhost:8042/api/dcim/manufacturers/7/
+        slug: juniper
+      model: QFX5100-48T-6Q
+      slug: qfx5100-48t-6q
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 9
+      name: ToR Switch
+      display: ToR Switch
+      url: http://localhost:8042/api/dcim/device-roles/9/
+      slug: tor-switch
+    tenant: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 13
+      name: NC State University
+      display: NC State University
+      url: http://localhost:8042/api/tenancy/tenants/13/
+      slug: nc-state
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 21
+      name: MDF
+      display: MDF
+      url: http://localhost:8042/api/dcim/sites/21/
+      slug: ncsu-065
+    location: !!python/object:annetbox.v42.models.LocationBrief
+      id: 1
+      name: Row 1
+      display: Row 1
+      url: http://localhost:8042/api/dcim/locations/1/
+      slug: row-1
+      description: ''
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 19
+      name: R106
+      display: R106
+      url: http://localhost:8042/api/dcim/racks/19/
+    position: 25.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: rear
+      label: Rear
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2021-12-30 00:00:00+00:00
+    last_updated: 2021-12-30 16:17:27.958000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 102
+    name: null
+    display: r107-torsw:1
+    url: http://localhost:8042/api/dcim/devices/102/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 5
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 7
+        name: Juniper
+        display: Juniper
+        url: http://localhost:8042/api/dcim/manufacturers/7/
+        slug: juniper
+      model: QFX5100-48T-6Q
+      slug: qfx5100-48t-6q
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 9
+      name: ToR Switch
+      display: ToR Switch
+      url: http://localhost:8042/api/dcim/device-roles/9/
+      slug: tor-switch
+    tenant: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 13
+      name: NC State University
+      display: NC State University
+      url: http://localhost:8042/api/tenancy/tenants/13/
+      slug: nc-state
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 21
+      name: MDF
+      display: MDF
+      url: http://localhost:8042/api/dcim/sites/21/
+      slug: ncsu-065
+    location: !!python/object:annetbox.v42.models.LocationBrief
+      id: 1
+      name: Row 1
+      display: Row 1
+      url: http://localhost:8042/api/dcim/locations/1/
+      slug: row-1
+      description: ''
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 20
+      name: R107
+      display: R107
+      url: http://localhost:8042/api/dcim/racks/20/
+    position: 26.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: rear
+      label: Rear
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2021-12-30 00:00:00+00:00
+    last_updated: 2023-12-29 15:45:10.001313+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 103
+    name: null
+    display: r107-torsw:2
+    url: http://localhost:8042/api/dcim/devices/103/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 5
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 7
+        name: Juniper
+        display: Juniper
+        url: http://localhost:8042/api/dcim/manufacturers/7/
+        slug: juniper
+      model: QFX5100-48T-6Q
+      slug: qfx5100-48t-6q
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 9
+      name: ToR Switch
+      display: ToR Switch
+      url: http://localhost:8042/api/dcim/device-roles/9/
+      slug: tor-switch
+    tenant: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 13
+      name: NC State University
+      display: NC State University
+      url: http://localhost:8042/api/tenancy/tenants/13/
+      slug: nc-state
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 21
+      name: MDF
+      display: MDF
+      url: http://localhost:8042/api/dcim/sites/21/
+      slug: ncsu-065
+    location: !!python/object:annetbox.v42.models.LocationBrief
+      id: 1
+      name: Row 1
+      display: Row 1
+      url: http://localhost:8042/api/dcim/locations/1/
+      slug: row-1
+      description: ''
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 20
+      name: R107
+      display: R107
+      url: http://localhost:8042/api/dcim/racks/20/
+    position: 25.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: rear
+      label: Rear
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2021-12-30 00:00:00+00:00
+    last_updated: 2021-12-30 16:17:56.487000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 104
+    name: null
+    display: r108-torsw:1
+    url: http://localhost:8042/api/dcim/devices/104/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 5
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 7
+        name: Juniper
+        display: Juniper
+        url: http://localhost:8042/api/dcim/manufacturers/7/
+        slug: juniper
+      model: QFX5100-48T-6Q
+      slug: qfx5100-48t-6q
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 9
+      name: ToR Switch
+      display: ToR Switch
+      url: http://localhost:8042/api/dcim/device-roles/9/
+      slug: tor-switch
+    tenant: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 13
+      name: NC State University
+      display: NC State University
+      url: http://localhost:8042/api/tenancy/tenants/13/
+      slug: nc-state
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 21
+      name: MDF
+      display: MDF
+      url: http://localhost:8042/api/dcim/sites/21/
+      slug: ncsu-065
+    location: !!python/object:annetbox.v42.models.LocationBrief
+      id: 1
+      name: Row 1
+      display: Row 1
+      url: http://localhost:8042/api/dcim/locations/1/
+      slug: row-1
+      description: ''
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 21
+      name: R108
+      display: R108
+      url: http://localhost:8042/api/dcim/racks/21/
+    position: 26.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: rear
+      label: Rear
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2021-12-30 00:00:00+00:00
+    last_updated: 2023-12-29 15:45:10.004695+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 105
+    name: null
+    display: r108-torsw:2
+    url: http://localhost:8042/api/dcim/devices/105/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 5
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 7
+        name: Juniper
+        display: Juniper
+        url: http://localhost:8042/api/dcim/manufacturers/7/
+        slug: juniper
+      model: QFX5100-48T-6Q
+      slug: qfx5100-48t-6q
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 9
+      name: ToR Switch
+      display: ToR Switch
+      url: http://localhost:8042/api/dcim/device-roles/9/
+      slug: tor-switch
+    tenant: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 13
+      name: NC State University
+      display: NC State University
+      url: http://localhost:8042/api/tenancy/tenants/13/
+      slug: nc-state
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 21
+      name: MDF
+      display: MDF
+      url: http://localhost:8042/api/dcim/sites/21/
+      slug: ncsu-065
+    location: !!python/object:annetbox.v42.models.LocationBrief
+      id: 1
+      name: Row 1
+      display: Row 1
+      url: http://localhost:8042/api/dcim/locations/1/
+      slug: row-1
+      description: ''
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 21
+      name: R108
+      display: R108
+      url: http://localhost:8042/api/dcim/racks/21/
+    position: 25.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: rear
+      label: Rear
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2021-12-30 00:00:00+00:00
+    last_updated: 2021-12-30 16:18:24.555000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null
+  - !!python/object:annetbox.v42.models.Device
+    id: 106
+    name: null
+    display: Lenovo Flex system (106)
+    url: http://localhost:8042/api/dcim/devices/106/
+    device_type: !!python/object:annetbox.v42.models.DeviceType
+      id: 14
+      manufacturer: !!python/object:annetbox.v42.models.EntityWithSlug
+        id: 14
+        name: Lenovo
+        display: Lenovo
+        url: http://localhost:8042/api/dcim/manufacturers/14/
+        slug: lenovo
+      model: Flex system
+      slug: flex-system
+    role: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 7
+      name: Application Server
+      display: Application Server
+      url: http://localhost:8042/api/dcim/device-roles/7/
+      slug: application-server
+    tenant: null
+    platform: null
+    serial: ''
+    asset_tag: null
+    site: !!python/object:annetbox.v42.models.EntityWithSlug
+      id: 21
+      name: MDF
+      display: MDF
+      url: http://localhost:8042/api/dcim/sites/21/
+      slug: ncsu-065
+    location: !!python/object:annetbox.v42.models.LocationBrief
+      id: 2
+      name: Row 2
+      display: Row 2
+      url: http://localhost:8042/api/dcim/locations/2/
+      slug: row-2
+      description: ''
+    rack: !!python/object:annetbox.v42.models.Entity
+      id: 22
+      name: R201
+      display: R201
+      url: http://localhost:8042/api/dcim/racks/22/
+    position: 9.0
+    face: !!python/object:annetbox.v42.models.Label
+      value: front
+      label: Front
+    status: !!python/object:annetbox.v42.models.Label
+      value: active
+      label: Active
+    primary_ip: null
+    primary_ip4: null
+    primary_ip6: null
+    tags: []
+    custom_fields: {}
+    created: 2022-01-10 00:00:00+00:00
+    last_updated: 2022-01-10 21:00:04.030000+00:00
+    comments: ''
+    cluster: null
+    config_context: {}
+    config_template: null

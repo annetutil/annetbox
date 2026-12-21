@@ -229,7 +229,13 @@ class Site(Entity):
     tenant: TenantBrief | None = None
 
 @dataclass
+class DeviceBrief(Entity):
+    name: str | None  # a device may have no name
+
+
+@dataclass
 class Device(Entity):
+    name: str | None  # a device may have no name
     url: str
     display: str  # renamed in 3.x from display_name
     device_type: DeviceType
