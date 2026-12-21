@@ -2,9 +2,10 @@ from unittest.mock import Mock
 
 import pytest
 
-from annetbox.base.client_async import collect
+from annetbox.base.client_async import BaseNetboxClient, collect
 from annetbox.base.models import PagingResponse
 from .data import Data
+from .test_auth import TOKENS
 
 
 class FakeClient:
@@ -67,3 +68,20 @@ async def test_collect_by_empty_field():
     assert res.next is None
     assert res.results == []
     assert client.items_mock.call_count == 0
+
+
+@pytest.mark.parametrize(("token", "expected"), TOKENS)
+async def test_async_client_auth_header(token, expected):
+    client = BaseNetboxClient("https://netbox.example", token=token)
+    try:
+        assert client.session.headers["Authorization"] == expected
+    finally:
+        await client.close()
+
+
+async def test_async_client_no_token():
+    client = BaseNetboxClient("https://netbox.example")
+    try:
+        assert "Authorization" not in client.session.headers
+    finally:
+        await client.close()
