@@ -1,26 +1,21 @@
-from annetbox.base.models import PagingResponse
+import json
+from inspect import isawaitable
+from unittest.mock import AsyncMock, MagicMock
+
+URL = "https://example.org/netbox/"
 
 
-class Data:
-    def __init__(self, max: int) -> None:
-        self.max = max
+def response(status, body):
+    """Provide the requests response and aiohttp context manager interfaces."""
+    raw = body if isinstance(body, bytes) else json.dumps(body).encode()
+    result = MagicMock(
+        status_code=status, status=status, reason="", headers={}, content=raw,
+    )
+    result.read = AsyncMock(return_value=raw)
+    result.__aenter__.return_value = result
+    return result
 
-    def items(
-            self,
-            ids: list[int] | None = None,
-            offset: int = 0,
-            limit: int = 10,
-    ) -> PagingResponse[int]:
-        if ids is None:
-            all_data = range(self.max)
-        else:
-            all_data = [x for x in ids if x in range(self.max)]
-        data = all_data[offset:offset + limit]
-        count = len(data)
-        next_page = (offset + limit) < len(all_data)
-        return PagingResponse(
-            results=data,
-            next="+++" if next_page else None,
-            previous=None,
-            count=count,
-        )
+
+async def call(method, *args, **kwargs):
+    result = method(*args, **kwargs)
+    return await result if isawaitable(result) else result

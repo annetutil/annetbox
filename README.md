@@ -24,7 +24,48 @@ netbox = NetboxV37(url="https://demo.netbox.dev", token="YOUR NETBOX TOKEN")
 res = netbox.dcim_devices(limit=1)
 ```
 
+For the async client, install `annetbox[async]` and use the same methods
+with `await`. Create and close the client inside the event loop.
+
+```python
+from annetbox.v37.client_async import NetboxV37
+
+
+async def list_devices(url, token):
+    netbox = NetboxV37(url=url, token=token)
+    try:
+        return await netbox.dcim_devices(limit=1)
+    finally:
+        await netbox.close()
+```
+
+### Collecting pages
+
+`dcim_devices()` returns one page. `dcim_all_devices()` follows the pagination
+links and returns a single `PagingResponse`. Use `page_size` to set the
+requested page size (default 100). A positive `limit` caps the number of
+objects collected starting at `offset`.
+
+Methods such as `dcim_all_devices_by_id(id=ids)` split large filters into
+batches. Each batch has its own `offset` and `limit`. The sync client can
+process batches in parallel with `threads` greater than one. The async client
+processes them sequentially. Both preserve batch order.
+
 ## Configuration
+
+### Request timeouts
+
+The sync HTTP adapter uses a 300-second timeout when the request has no
+timeout or passes `None`. An explicit numeric timeout takes precedence.
+The async client uses the timeout configured on its aiohttp session.
+
+### Errors
+
+Import exceptions from `annetbox.base.exceptions`. HTTP 4xx responses raise
+`ClientWithBodyError` and 5xx responses raise `ServerWithBodyError`.
+Both expose `status_code` and `body`. The body contains decoded JSON when
+available and raw bytes otherwise. Transport failures wrapped in
+`ClientLibraryError` retain the original exception as `__cause__`.
 
 ### Verbose logging
 
@@ -61,16 +102,14 @@ netbox = NetboxV37(url=url, token=token, ssl_context=context)
 
 ### Adding new methods
 
-1. Read openapi spec
-2. Edit `models.py`
-3. Edit `client_async.py`, do not forget adding `limit`/`offset`
-4. Convert async code to sync
-
-```shell
-python transform_to_sync.py src/annetbox/v37/client_async.py > src/annetbox/v37/client_sync.py
-python transform_to_sync.py src/annetbox/v41/client_async.py > src/annetbox/v41/client_sync.py
-python transform_to_sync.py src/annetbox/v42/client_async.py > src/annetbox/v42/client_sync.py
-```
+1. Read the OpenAPI specification for the target NetBox version.
+2. Update the version's `models.py` and its Adaptix rules in `client.py`.
+3. Declare the method once in `client.py` with `def` and a Descanso decorator
+   such as `@rest.get(...)`. The client transport determines whether callers
+   use `await`.
+4. Include `limit` and `offset` for paginated endpoints and add a `collect()`
+   variant where needed.
+5. Test both transports with `pytest`.
 
 ### Integration tests
 

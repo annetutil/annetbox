@@ -28,10 +28,10 @@ make test
 pytest
 
 # Run a specific test file
-pytest tests/base/test_client_sync.py
+pytest tests/base/test_collect.py
 
 # Run a specific test
-pytest tests/base/test_client_sync.py::test_collect_all
+pytest tests/base/test_collect.py::test_collect_all
 ```
 
 ### Integration Testing
@@ -94,24 +94,24 @@ python -m build
 ### Version-based Structure
 The codebase is organized by Netbox API versions, each in its own module (`v37/`, `v41/`, `v42/`). Each version module contains:
 - `models.py` - Dataclass models for API responses/requests
-- `client_async.py` - Async client implementation
-- `client_sync.py` - Sync client (auto-generated from async)
+- `client.py` - Shared endpoint declarations and a version-specific Descanso `RestBuilder`
+- `client_async.py` and `client_sync.py` - Public classes combining the shared methods with the corresponding transport
 
 ### Base Client Architecture
 The `base/` module provides the foundation:
-- `client_async.py` / `client_sync.py` - Base client classes with HTTP handling and pagination
+- `client_async.py` / `client_sync.py` - HTTP transports, session setup and lifecycle
+- `collect.py` - Shared pagination and batching
+- `rest.py` and `status.py` - Shared HTTP transformers and status endpoint
 - `models.py` - Common models like `PagingResponse`, `Status`
 - `exceptions.py` - Custom exceptions
 
 ### Key Patterns
 
-**Pagination handling**: The `collect()` decorator (defined in base clients) wraps API methods to automatically handle pagination. It supports two modes:
+**Pagination handling**: The `collect()` factory in `base/collect.py` wraps a Descanso endpoint in a descriptor. Each base client implements `_collect` for its transport and uses the shared `Pagination` class. It supports two modes:
 1. Page-based collection - fetches all pages sequentially
 2. Batched field collection - splits large filter lists into batches to avoid URL length limits
 
-**Async-to-Sync transformation**: Sync clients are NOT manually maintained. They are generated from async clients using `transform_to_sync.py`, which removes `async`/`await` keywords and swaps base client imports.
-
-**API method pattern**: Methods use `dataclass-rest` decorators (`@get`, `@post`, `@delete`) with pass-through implementations. The actual HTTP logic is in the base client and decorators.
+**API method pattern**: Declare methods once with `def` and Descanso decorators (`@rest.get`, `@rest.post`, `@rest.delete`). Descanso binds each method to the sync or async transport at attribute access.
 
 ## Adding New API Methods
 
@@ -121,20 +121,14 @@ Follow this workflow when adding new Netbox API endpoints:
 
 2. **Edit `models.py`** in the version directory to add/update dataclass models for the endpoint
 
-3. **Edit `client_async.py`** to add the new method:
-   - Add `@get`/`@post`/`@delete` decorator with endpoint path
+3. **Edit `client.py`** to add the new method:
+   - Add `@rest.get`/`@rest.post`/`@rest.delete` decorator with endpoint path
    - Include all filter parameters with type hints
    - Always include `limit: int = 20` and `offset: int = 0` for paginated endpoints
-   - Add a `pass` body (implementation is in decorator)
+   - Use `raise NotImplementedError` as the body. Descanso supplies the implementation.
    - Add a `collect()` variant if needed (e.g., `dcim_all_devices = collect(dcim_devices, field="id")`)
 
-4. **Generate sync client** by running:
-   ```bash
-   python transform_to_sync.py src/annetbox/v42/client_async.py > src/annetbox/v42/client_sync.py
-   ```
-   Repeat for all modified versions (v37, v41, v42 as needed)
-
-5. **Test the changes** with pytest
+4. **Test both transports** with pytest
 
 ## Testing Strategy
 
@@ -189,7 +183,7 @@ git commit -m "Add consistency tests for v42 fixtures"
 ## Important Notes
 
 - The main branch for PRs is `develop`, not `main`
-- Sync clients are auto-generated - never edit them directly
+- Keep version-specific endpoints in `client.py` so both transports use the same declared API
 - The `collect()` decorator's default batch size is 100 (calculated to fit UUIDs in 4KB URL length)
 - Methods with heavy responses should use smaller batch sizes (e.g., `batch_size=10` for interfaces)
 - The library uses `adaptix` for serialization with custom name mapping and type loaders
