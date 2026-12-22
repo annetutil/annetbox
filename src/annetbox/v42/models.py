@@ -353,11 +353,6 @@ class NewCable:
 
 
 @dataclass
-class ItemToDelete:
-    id: int
-
-
-@dataclass
 class Prefix:
     id: int
     prefix: str

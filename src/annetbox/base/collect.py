@@ -1,20 +1,14 @@
-from __future__ import annotations
-
+from collections.abc import Awaitable, Callable, Iterator
 from dataclasses import dataclass
-from functools import partial
-from inspect import signature
-from typing import TYPE_CHECKING, Any, Generic, ParamSpec, TypeVar, overload
+from functools import cached_property, partial
+from inspect import Signature, signature
+from typing import Any, Generic, ParamSpec, TypeVar, overload
 from urllib.parse import parse_qs, urlsplit
 
+from descanso.api.method_descriptor import MethodBinder
+from descanso.client import AsyncClient, SyncClient
+
 from .models import PagingResponse
-
-if TYPE_CHECKING:
-    from collections.abc import Awaitable, Callable, Iterator
-
-    from descanso.api.method_descriptor import MethodBinder
-
-    from .client_async import BaseNetboxClient as AsyncClient
-    from .client_sync import BaseNetboxClient as SyncClient
 
 P = ParamSpec("P")
 T = TypeVar("T")
@@ -75,14 +69,17 @@ class Collect(Generic[P, T]):
     field: str
     batch_size: int
 
+    @cached_property
+    def _signature(self) -> Signature:
+        # Bind the endpoint's self without retaining a client instance.
+        return signature(partial(self.method.spec.func, None))
+
     def params(self, args, kwargs) -> dict[str, Any]:
         if not args:
             return kwargs
         # Positional filters must be batched just like keyword filters.
-        sig = signature(self.method.spec.func)
-        sig = sig.replace(parameters=list(sig.parameters.values())[1:])
         page_size = kwargs.pop("page_size", 100)
-        params = sig.bind(*args, **kwargs).arguments
+        params = self._signature.bind(*args, **kwargs).arguments
         params["page_size"] = page_size
         return params
 
@@ -108,7 +105,7 @@ class Collect(Generic[P, T]):
     @overload
     def __get__(
         self, instance: None, owner: type | None = None,
-    ) -> Collect[P, T]: ...
+    ) -> "Collect[P, T]": ...
 
     def __get__(self, instance, owner=None):
         if instance is None:
