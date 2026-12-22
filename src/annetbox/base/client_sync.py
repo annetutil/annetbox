@@ -16,6 +16,7 @@ from dataclass_rest.http.requests import RequestsClient, RequestsMethod
 from requests import Response, Session
 from requests.adapters import HTTPAdapter
 
+from .auth import auth_header
 from .exceptions import ClientWithBodyError, ServerWithBodyError
 from .models import Model, PagingResponse, Status
 
@@ -209,7 +210,7 @@ class BaseNetboxClient(RequestsClient):
         self.pool = self._init_pool(threads)
 
         if token:
-            session.headers["Authorization"] = f"Token {token}"
+            session.headers["Authorization"] = auth_header(token)
         if session_factory:
             session = session_factory(session)
         super().__init__(url, session)

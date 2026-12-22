@@ -11,6 +11,7 @@ from dataclass_rest.client_protocol import FactoryProtocol
 from dataclass_rest.http.aiohttp import AiohttpClient, AiohttpMethod
 from dataclass_rest.http_request import HttpRequest
 
+from .auth import auth_header
 from .exceptions import ClientWithBodyError, ServerWithBodyError
 from .models import Model, PagingResponse, Status
 
@@ -150,7 +151,7 @@ class BaseNetboxClient(AiohttpClient):
         connector = TCPConnector(ssl=ssl_context)
         session = ClientSession(connector=connector)
         if token:
-            session.headers["Authorization"] = f"Token {token}"
+            session.headers["Authorization"] = auth_header(token)
         if session_factory:
             session = session_factory(session)
         super().__init__(url, session)
