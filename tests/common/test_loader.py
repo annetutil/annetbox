@@ -190,6 +190,12 @@ def test_fill_addresses_prefixes_and_groups(version):
     assert loaded_assignment.group.group_id == group.group_id
 
 
+def test_client_is_available_as_netbox(version):
+    # compatibility with the adapter of annet
+    loader = make_loader(version)
+    assert loader.netbox is loader.client
+
+
 # the methods of the adapter of annet and the methods of the client they call
 LEGACY_METHODS = {
     "get_site": ("dcim_site", False),

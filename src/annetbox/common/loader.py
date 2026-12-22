@@ -174,6 +174,14 @@ class NetboxLoader(
     # not break. These are the methods of the adapter of annet, use `client`
     # in new code, nothing is going to be added here.
     # They are going to be removed in the next major release.
+
+    # For compatibility: `storage.netbox` used to be the adapter of annet,
+    # which kept the client in its `netbox` attribute. Existing code reaches
+    # the client as `storage.netbox.netbox`, use `client` in new code.
+    @property
+    def netbox(self) -> Any:
+        return self.client
+
     def get_site(self, site_id: int) -> Any:
         return self.client.dcim_site(site_id)
 
