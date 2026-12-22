@@ -7,6 +7,7 @@ from descanso.client import AsyncResponseWrapper
 from descanso.http.aiohttp import AiohttpClient
 from descanso.request import HttpRequest
 
+from .auth import auth_header
 from .collect import Collect, Pagination, collect, collected_response
 from .exceptions import ClientLibraryError
 from .models import Model, PagingResponse
@@ -35,7 +36,7 @@ class BaseNetboxClient(AiohttpClient):
         connector = TCPConnector(ssl=ssl_context or True)
         session = ClientSession(connector=connector)
         if token:
-            session.headers["Authorization"] = f"Token {token}"
+            session.headers["Authorization"] = auth_header(token)
         if session_factory:
             session = session_factory(session)
         self.base_url = url

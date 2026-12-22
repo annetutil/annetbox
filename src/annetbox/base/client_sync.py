@@ -12,6 +12,7 @@ from descanso.request import HttpRequest
 from requests import RequestException, Session
 from requests.adapters import HTTPAdapter
 
+from .auth import auth_header
 from .collect import Collect, Pagination, collect, collected_response
 from .exceptions import ClientLibraryError
 from .models import Model, PagingResponse
@@ -86,7 +87,7 @@ class BaseNetboxClient(RequestsClient):
         self.pool = self._init_pool(threads)
 
         if token:
-            session.headers["Authorization"] = f"Token {token}"
+            session.headers["Authorization"] = auth_header(token)
         if session_factory:
             session = session_factory(session)
         self.base_url = url
