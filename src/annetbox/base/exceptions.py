@@ -1,8 +1,4 @@
-from dataclass_rest.exceptions import (
-    ClientError,
-    ClientLibraryError,
-    ServerError,
-)
+from descanso import ClientError, HttpStatusError, ServerError
 
 __all__ = [
     "ClientError",
@@ -13,30 +9,26 @@ __all__ = [
 ]
 
 
-class ErrorWithBody:
-    body = None
+class ClientLibraryError(RuntimeError):
+    """The underlying HTTP client failed to complete a request."""
+
+
+class _NetboxHTTPError(HttpStatusError):
+    def __init__(self, status_code: int, status_text: str = "", *, body=None):
+        super().__init__(status_code, status_text, body)
 
     def __str__(self):
         if self.body:
-            ret = ["HttpResponse error:"]
-
-            if hasattr(self, "status_code"):
-                ret.append(f"status_code={self.status_code};")
-
-            ret.append(f"body={self.body};")
-
-            return " ".join(ret)
-
+            return (
+                f"HttpResponse error: status_code={self.status_code}; "
+                f"body={self.body};"
+            )
         return super().__str__()
 
 
-class ClientWithBodyError(ErrorWithBody, ClientError):
-    def __init__(self, *args, body=None, **kwargs):
-        self.body = body
-        super().__init__(*args, **kwargs)
+class ClientWithBodyError(_NetboxHTTPError, ClientError):
+    pass
 
 
-class ServerWithBodyError(ErrorWithBody, ServerError):
-    def __init__(self, *args, body=None, **kwargs):
-        self.body = body
-        super().__init__(*args, **kwargs)
+class ServerWithBodyError(_NetboxHTTPError, ServerError):
+    pass
