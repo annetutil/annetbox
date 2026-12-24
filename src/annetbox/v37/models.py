@@ -48,12 +48,17 @@ class CircuitBrief:
 
 
 @dataclass
+class DeviceBrief(Entity):
+    name: str | None  # a device may have no name
+
+
+@dataclass
 class LinkPeer:
     id: int
     display: str
     url: str
     cable: int
-    device: Entity | None = None
+    device: DeviceBrief | None = None
     term_side: str | None = None
     circuit: CircuitBrief | None = None
 
@@ -74,7 +79,7 @@ class InterfaceType:
 
 @dataclass
 class InterfaceConnectedEndpoint(Entity):
-    device: Entity | None = None
+    device: DeviceBrief | None = None
     cable: int | None = None
 
 
@@ -98,7 +103,7 @@ class VrfBrief(Entity):
 class Interface(Entity):
     cable: InterfaceCable | None
     cable_end: str
-    device: Entity
+    device: DeviceBrief
     label: str
     link_peers: list[LinkPeer]
     link_peers_type: str | None
@@ -125,7 +130,7 @@ class Interface(Entity):
 @dataclass
 class ConsolePort(Entity):
     cable: InterfaceCable | None
-    device: Entity
+    device: DeviceBrief
     label: str
     type: InterfaceType
     description: str
@@ -225,11 +230,6 @@ class Site(Entity):
 
 
 @dataclass
-class DeviceBrief(Entity):
-    name: str | None  # a device may have no name
-
-
-@dataclass
 class Device(Entity):
     name: str | None  # a device may have no name
     url: str
@@ -268,7 +268,7 @@ class IpFamily:
 
 @dataclass
 class IpAddrAssignedObject(Entity):
-    device: Entity | None = None
+    device: DeviceBrief | None = None
     virtual_machine: Entity | None = None
 
 
@@ -440,7 +440,7 @@ class TraceTermination:
 
     # interfaces, front-ports, rear-ports
     name: str | None = None
-    device: Entity | None = None
+    device: DeviceBrief | None = None
 
     # circuit-terminations
     term_side: str | None = None

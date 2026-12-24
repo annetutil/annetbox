@@ -18,6 +18,11 @@ class Entity:
 
 
 @dataclass
+class DeviceBrief(Entity):
+    name: str | None  # a device may have no name
+
+
+@dataclass
 class EntityWithSlug(Entity):
     slug: str
 
@@ -100,7 +105,7 @@ class DeviceIp:
 
 @dataclass
 class InterfaceConnectedEndpoint(Entity):
-    device: Entity | None
+    device: DeviceBrief | None
 
 
 @dataclass
@@ -165,7 +170,7 @@ _FHRPGroupAssignmentT = TypeVar(
 
 @dataclass
 class Interface(Entity, Generic[_IpAddressT, _FHRPGroupAssignmentT]):
-    device: Entity
+    device: DeviceBrief
     enabled: bool
     description: str
     type: InterfaceType
@@ -258,7 +263,7 @@ class NetboxDevice(Entity, Generic[_InterfaceT, _DeviceIPT]):
     interfaces: list[_InterfaceT] = field(default_factory=list, kw_only=True)
 
     @property
-    def neighbors(self) -> list[Entity]:
+    def neighbors(self) -> list[DeviceBrief]:
         return [
             endpoint.device
             for iface in self.interfaces
@@ -270,7 +275,8 @@ class NetboxDevice(Entity, Generic[_InterfaceT, _DeviceIPT]):
     # compat
     @property
     def neighbours_fqdns(self) -> list[str]:
-        return [dev.name for dev in self.neighbors]
+        # there is no fqdn for a device without a name
+        return [dev.name for dev in self.neighbors if dev.name is not None]
 
     @property
     def neighbours_ids(self) -> list[int]:

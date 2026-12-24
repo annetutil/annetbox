@@ -7,7 +7,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 1
   name: GigabitEthernet0/0/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 1
     name: dmi01-akron-rtr01
   enabled: true
@@ -38,7 +38,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 2
   name: GigabitEthernet0/0/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 1
     name: dmi01-akron-rtr01
   enabled: true
@@ -65,7 +65,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 3
   name: GigabitEthernet0/1/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 1
     name: dmi01-akron-rtr01
   enabled: true
@@ -77,7 +77,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 170
     name: GigabitEthernet1/0/1
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 14
       name: dmi01-akron-sw01
   mode: null
@@ -100,7 +100,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 4
   name: GigabitEthernet0/1/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 1
     name: dmi01-akron-rtr01
   enabled: true
@@ -112,7 +112,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 171
     name: GigabitEthernet1/0/2
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 14
       name: dmi01-akron-sw01
   mode: null
@@ -135,7 +135,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 5
   name: GigabitEthernet0/1/2
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 1
     name: dmi01-akron-rtr01
   enabled: true
@@ -162,7 +162,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 6
   name: GigabitEthernet0/1/3
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 1
     name: dmi01-akron-rtr01
   enabled: true
@@ -189,7 +189,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 7
   name: GigabitEthernet0/1/4
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 1
     name: dmi01-akron-rtr01
   enabled: true
@@ -216,7 +216,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 8
   name: GigabitEthernet0/1/5
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 1
     name: dmi01-akron-rtr01
   enabled: true
@@ -243,7 +243,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 9
   name: GigabitEthernet0/1/6
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 1
     name: dmi01-akron-rtr01
   enabled: true
@@ -270,7 +270,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 10
   name: GigabitEthernet0/1/7
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 1
     name: dmi01-akron-rtr01
   enabled: true
@@ -297,7 +297,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 11
   name: GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 1
     name: dmi01-akron-rtr01
   enabled: true
@@ -324,7 +324,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 12
   name: Wlan-GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 1
     name: dmi01-akron-rtr01
   enabled: true
@@ -351,7 +351,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 13
   name: Cellular0/2/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 1
     name: dmi01-akron-rtr01
   enabled: true
@@ -378,7 +378,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 833
   name: Po1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 1
     name: dmi01-akron-rtr01
   enabled: true
@@ -405,7 +405,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 14
   name: GigabitEthernet0/0/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 2
     name: dmi01-albany-rtr01
   enabled: true
@@ -436,7 +436,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 15
   name: GigabitEthernet0/0/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 2
     name: dmi01-albany-rtr01
   enabled: true
@@ -463,7 +463,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 16
   name: GigabitEthernet0/1/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 2
     name: dmi01-albany-rtr01
   enabled: true
@@ -475,7 +475,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 221
     name: GigabitEthernet1/0/1
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 15
       name: dmi01-albany-sw01
   mode: null
@@ -498,7 +498,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 17
   name: GigabitEthernet0/1/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 2
     name: dmi01-albany-rtr01
   enabled: true
@@ -510,7 +510,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 222
     name: GigabitEthernet1/0/2
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 15
       name: dmi01-albany-sw01
   mode: null
@@ -533,7 +533,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 18
   name: GigabitEthernet0/1/2
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 2
     name: dmi01-albany-rtr01
   enabled: true
@@ -560,7 +560,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 19
   name: GigabitEthernet0/1/3
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 2
     name: dmi01-albany-rtr01
   enabled: true
@@ -587,7 +587,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 20
   name: GigabitEthernet0/1/4
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 2
     name: dmi01-albany-rtr01
   enabled: true
@@ -614,7 +614,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 21
   name: GigabitEthernet0/1/5
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 2
     name: dmi01-albany-rtr01
   enabled: true
@@ -641,7 +641,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 22
   name: GigabitEthernet0/1/6
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 2
     name: dmi01-albany-rtr01
   enabled: true
@@ -668,7 +668,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 23
   name: GigabitEthernet0/1/7
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 2
     name: dmi01-albany-rtr01
   enabled: true
@@ -695,7 +695,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 24
   name: GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 2
     name: dmi01-albany-rtr01
   enabled: true
@@ -722,7 +722,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 25
   name: Wlan-GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 2
     name: dmi01-albany-rtr01
   enabled: true
@@ -749,7 +749,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 26
   name: Cellular0/2/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 2
     name: dmi01-albany-rtr01
   enabled: true
@@ -776,7 +776,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 835
   name: Po1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 2
     name: dmi01-albany-rtr01
   enabled: true
@@ -803,7 +803,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 27
   name: GigabitEthernet0/0/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 3
     name: dmi01-binghamton-rtr01
   enabled: true
@@ -834,7 +834,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 28
   name: GigabitEthernet0/0/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 3
     name: dmi01-binghamton-rtr01
   enabled: true
@@ -861,7 +861,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 29
   name: GigabitEthernet0/1/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 3
     name: dmi01-binghamton-rtr01
   enabled: true
@@ -873,7 +873,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 272
     name: GigabitEthernet1/0/1
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 16
       name: dmi01-binghamton-sw01
   mode: null
@@ -896,7 +896,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 30
   name: GigabitEthernet0/1/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 3
     name: dmi01-binghamton-rtr01
   enabled: true
@@ -908,7 +908,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 273
     name: GigabitEthernet1/0/2
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 16
       name: dmi01-binghamton-sw01
   mode: null
@@ -931,7 +931,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 31
   name: GigabitEthernet0/1/2
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 3
     name: dmi01-binghamton-rtr01
   enabled: true
@@ -958,7 +958,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 32
   name: GigabitEthernet0/1/3
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 3
     name: dmi01-binghamton-rtr01
   enabled: true
@@ -985,7 +985,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 33
   name: GigabitEthernet0/1/4
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 3
     name: dmi01-binghamton-rtr01
   enabled: true
@@ -1012,7 +1012,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 34
   name: GigabitEthernet0/1/5
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 3
     name: dmi01-binghamton-rtr01
   enabled: true
@@ -1039,7 +1039,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 35
   name: GigabitEthernet0/1/6
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 3
     name: dmi01-binghamton-rtr01
   enabled: true
@@ -1066,7 +1066,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 36
   name: GigabitEthernet0/1/7
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 3
     name: dmi01-binghamton-rtr01
   enabled: true
@@ -1093,7 +1093,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 37
   name: GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 3
     name: dmi01-binghamton-rtr01
   enabled: true
@@ -1120,7 +1120,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 38
   name: Wlan-GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 3
     name: dmi01-binghamton-rtr01
   enabled: true
@@ -1147,7 +1147,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 39
   name: Cellular0/2/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 3
     name: dmi01-binghamton-rtr01
   enabled: true
@@ -1174,7 +1174,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 837
   name: Po1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 3
     name: dmi01-binghamton-rtr01
   enabled: true
@@ -1201,7 +1201,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 40
   name: GigabitEthernet0/0/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 4
     name: dmi01-buffalo-rtr01
   enabled: true
@@ -1232,7 +1232,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 41
   name: GigabitEthernet0/0/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 4
     name: dmi01-buffalo-rtr01
   enabled: true
@@ -1259,7 +1259,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 42
   name: GigabitEthernet0/1/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 4
     name: dmi01-buffalo-rtr01
   enabled: true
@@ -1271,7 +1271,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 323
     name: GigabitEthernet1/0/1
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 17
       name: dmi01-buffalo-sw01
   mode: null
@@ -1294,7 +1294,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 43
   name: GigabitEthernet0/1/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 4
     name: dmi01-buffalo-rtr01
   enabled: true
@@ -1306,7 +1306,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 324
     name: GigabitEthernet1/0/2
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 17
       name: dmi01-buffalo-sw01
   mode: null
@@ -1329,7 +1329,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 44
   name: GigabitEthernet0/1/2
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 4
     name: dmi01-buffalo-rtr01
   enabled: true
@@ -1356,7 +1356,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 45
   name: GigabitEthernet0/1/3
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 4
     name: dmi01-buffalo-rtr01
   enabled: true
@@ -1383,7 +1383,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 46
   name: GigabitEthernet0/1/4
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 4
     name: dmi01-buffalo-rtr01
   enabled: true
@@ -1410,7 +1410,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 47
   name: GigabitEthernet0/1/5
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 4
     name: dmi01-buffalo-rtr01
   enabled: true
@@ -1437,7 +1437,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 48
   name: GigabitEthernet0/1/6
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 4
     name: dmi01-buffalo-rtr01
   enabled: true
@@ -1464,7 +1464,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 49
   name: GigabitEthernet0/1/7
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 4
     name: dmi01-buffalo-rtr01
   enabled: true
@@ -1491,7 +1491,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 50
   name: GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 4
     name: dmi01-buffalo-rtr01
   enabled: true
@@ -1518,7 +1518,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 51
   name: Wlan-GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 4
     name: dmi01-buffalo-rtr01
   enabled: true
@@ -1545,7 +1545,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 52
   name: Cellular0/2/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 4
     name: dmi01-buffalo-rtr01
   enabled: true
@@ -1572,7 +1572,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 839
   name: Po1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 4
     name: dmi01-buffalo-rtr01
   enabled: true
@@ -1599,7 +1599,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 53
   name: GigabitEthernet0/0/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 5
     name: dmi01-camden-rtr01
   enabled: true
@@ -1630,7 +1630,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 54
   name: GigabitEthernet0/0/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 5
     name: dmi01-camden-rtr01
   enabled: true
@@ -1657,7 +1657,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 55
   name: GigabitEthernet0/1/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 5
     name: dmi01-camden-rtr01
   enabled: true
@@ -1669,7 +1669,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 374
     name: GigabitEthernet1/0/1
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 18
       name: dmi01-camden-sw01
   mode: null
@@ -1692,7 +1692,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 56
   name: GigabitEthernet0/1/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 5
     name: dmi01-camden-rtr01
   enabled: true
@@ -1704,7 +1704,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 375
     name: GigabitEthernet1/0/2
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 18
       name: dmi01-camden-sw01
   mode: null
@@ -1727,7 +1727,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 57
   name: GigabitEthernet0/1/2
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 5
     name: dmi01-camden-rtr01
   enabled: true
@@ -1754,7 +1754,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 58
   name: GigabitEthernet0/1/3
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 5
     name: dmi01-camden-rtr01
   enabled: true
@@ -1781,7 +1781,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 59
   name: GigabitEthernet0/1/4
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 5
     name: dmi01-camden-rtr01
   enabled: true
@@ -1808,7 +1808,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 60
   name: GigabitEthernet0/1/5
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 5
     name: dmi01-camden-rtr01
   enabled: true
@@ -1835,7 +1835,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 61
   name: GigabitEthernet0/1/6
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 5
     name: dmi01-camden-rtr01
   enabled: true
@@ -1862,7 +1862,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 62
   name: GigabitEthernet0/1/7
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 5
     name: dmi01-camden-rtr01
   enabled: true
@@ -1889,7 +1889,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 63
   name: GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 5
     name: dmi01-camden-rtr01
   enabled: true
@@ -1916,7 +1916,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 64
   name: Wlan-GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 5
     name: dmi01-camden-rtr01
   enabled: true
@@ -1943,7 +1943,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 65
   name: Cellular0/2/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 5
     name: dmi01-camden-rtr01
   enabled: true
@@ -1970,7 +1970,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 841
   name: Po1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 5
     name: dmi01-camden-rtr01
   enabled: true
@@ -1997,7 +1997,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 66
   name: GigabitEthernet0/0/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 6
     name: dmi01-nashua-rtr01
   enabled: true
@@ -2028,7 +2028,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 67
   name: GigabitEthernet0/0/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 6
     name: dmi01-nashua-rtr01
   enabled: true
@@ -2055,7 +2055,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 68
   name: GigabitEthernet0/1/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 6
     name: dmi01-nashua-rtr01
   enabled: true
@@ -2067,7 +2067,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 425
     name: GigabitEthernet1/0/1
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 19
       name: dmi01-nashua-sw01
   mode: null
@@ -2090,7 +2090,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 69
   name: GigabitEthernet0/1/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 6
     name: dmi01-nashua-rtr01
   enabled: true
@@ -2102,7 +2102,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 426
     name: GigabitEthernet1/0/2
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 19
       name: dmi01-nashua-sw01
   mode: null
@@ -2125,7 +2125,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 70
   name: GigabitEthernet0/1/2
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 6
     name: dmi01-nashua-rtr01
   enabled: true
@@ -2152,7 +2152,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 71
   name: GigabitEthernet0/1/3
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 6
     name: dmi01-nashua-rtr01
   enabled: true
@@ -2179,7 +2179,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 72
   name: GigabitEthernet0/1/4
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 6
     name: dmi01-nashua-rtr01
   enabled: true
@@ -2206,7 +2206,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 73
   name: GigabitEthernet0/1/5
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 6
     name: dmi01-nashua-rtr01
   enabled: true
@@ -2233,7 +2233,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 74
   name: GigabitEthernet0/1/6
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 6
     name: dmi01-nashua-rtr01
   enabled: true
@@ -2260,7 +2260,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 75
   name: GigabitEthernet0/1/7
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 6
     name: dmi01-nashua-rtr01
   enabled: true
@@ -2287,7 +2287,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 76
   name: GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 6
     name: dmi01-nashua-rtr01
   enabled: true
@@ -2314,7 +2314,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 77
   name: Wlan-GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 6
     name: dmi01-nashua-rtr01
   enabled: true
@@ -2341,7 +2341,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 78
   name: Cellular0/2/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 6
     name: dmi01-nashua-rtr01
   enabled: true
@@ -2368,7 +2368,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 843
   name: Po1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 6
     name: dmi01-nashua-rtr01
   enabled: true
@@ -2395,7 +2395,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 79
   name: GigabitEthernet0/0/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 7
     name: dmi01-pittsfield-rtr01
   enabled: true
@@ -2426,7 +2426,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 80
   name: GigabitEthernet0/0/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 7
     name: dmi01-pittsfield-rtr01
   enabled: true
@@ -2453,7 +2453,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 81
   name: GigabitEthernet0/1/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 7
     name: dmi01-pittsfield-rtr01
   enabled: true
@@ -2465,7 +2465,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 476
     name: GigabitEthernet1/0/1
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 20
       name: dmi01-pittsfield-sw01
   mode: null
@@ -2488,7 +2488,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 82
   name: GigabitEthernet0/1/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 7
     name: dmi01-pittsfield-rtr01
   enabled: true
@@ -2500,7 +2500,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 477
     name: GigabitEthernet1/0/2
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 20
       name: dmi01-pittsfield-sw01
   mode: null
@@ -2523,7 +2523,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 83
   name: GigabitEthernet0/1/2
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 7
     name: dmi01-pittsfield-rtr01
   enabled: true
@@ -2550,7 +2550,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 84
   name: GigabitEthernet0/1/3
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 7
     name: dmi01-pittsfield-rtr01
   enabled: true
@@ -2577,7 +2577,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 85
   name: GigabitEthernet0/1/4
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 7
     name: dmi01-pittsfield-rtr01
   enabled: true
@@ -2604,7 +2604,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 86
   name: GigabitEthernet0/1/5
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 7
     name: dmi01-pittsfield-rtr01
   enabled: true
@@ -2631,7 +2631,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 87
   name: GigabitEthernet0/1/6
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 7
     name: dmi01-pittsfield-rtr01
   enabled: true
@@ -2658,7 +2658,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 88
   name: GigabitEthernet0/1/7
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 7
     name: dmi01-pittsfield-rtr01
   enabled: true
@@ -2685,7 +2685,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 89
   name: GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 7
     name: dmi01-pittsfield-rtr01
   enabled: true
@@ -2712,7 +2712,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 90
   name: Wlan-GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 7
     name: dmi01-pittsfield-rtr01
   enabled: true
@@ -2739,7 +2739,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 91
   name: Cellular0/2/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 7
     name: dmi01-pittsfield-rtr01
   enabled: true
@@ -2766,7 +2766,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 845
   name: Po1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 7
     name: dmi01-pittsfield-rtr01
   enabled: true
@@ -2793,7 +2793,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 92
   name: GigabitEthernet0/0/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 8
     name: dmi01-rochester-rtr01
   enabled: true
@@ -2824,7 +2824,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 93
   name: GigabitEthernet0/0/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 8
     name: dmi01-rochester-rtr01
   enabled: true
@@ -2851,7 +2851,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 94
   name: GigabitEthernet0/1/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 8
     name: dmi01-rochester-rtr01
   enabled: true
@@ -2863,7 +2863,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 527
     name: GigabitEthernet1/0/1
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 21
       name: dmi01-rochster-sw01
   mode: null
@@ -2886,7 +2886,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 95
   name: GigabitEthernet0/1/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 8
     name: dmi01-rochester-rtr01
   enabled: true
@@ -2898,7 +2898,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 528
     name: GigabitEthernet1/0/2
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 21
       name: dmi01-rochster-sw01
   mode: null
@@ -2921,7 +2921,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 96
   name: GigabitEthernet0/1/2
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 8
     name: dmi01-rochester-rtr01
   enabled: true
@@ -2948,7 +2948,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 97
   name: GigabitEthernet0/1/3
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 8
     name: dmi01-rochester-rtr01
   enabled: true
@@ -2975,7 +2975,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 98
   name: GigabitEthernet0/1/4
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 8
     name: dmi01-rochester-rtr01
   enabled: true
@@ -3002,7 +3002,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 99
   name: GigabitEthernet0/1/5
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 8
     name: dmi01-rochester-rtr01
   enabled: true
@@ -3029,7 +3029,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 100
   name: GigabitEthernet0/1/6
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 8
     name: dmi01-rochester-rtr01
   enabled: true
@@ -3056,7 +3056,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 101
   name: GigabitEthernet0/1/7
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 8
     name: dmi01-rochester-rtr01
   enabled: true
@@ -3083,7 +3083,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 102
   name: GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 8
     name: dmi01-rochester-rtr01
   enabled: true
@@ -3110,7 +3110,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 103
   name: Wlan-GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 8
     name: dmi01-rochester-rtr01
   enabled: true
@@ -3137,7 +3137,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 104
   name: Cellular0/2/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 8
     name: dmi01-rochester-rtr01
   enabled: true
@@ -3164,7 +3164,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 847
   name: Po1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 8
     name: dmi01-rochester-rtr01
   enabled: true
@@ -3191,7 +3191,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 105
   name: GigabitEthernet0/0/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 9
     name: dmi01-scranton-rtr01
   enabled: true
@@ -3222,7 +3222,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 106
   name: GigabitEthernet0/0/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 9
     name: dmi01-scranton-rtr01
   enabled: true
@@ -3249,7 +3249,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 107
   name: GigabitEthernet0/1/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 9
     name: dmi01-scranton-rtr01
   enabled: true
@@ -3261,7 +3261,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 578
     name: GigabitEthernet1/0/1
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 22
       name: dmi01-scranton-sw01
   mode: null
@@ -3284,7 +3284,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 108
   name: GigabitEthernet0/1/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 9
     name: dmi01-scranton-rtr01
   enabled: true
@@ -3296,7 +3296,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 579
     name: GigabitEthernet1/0/2
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 22
       name: dmi01-scranton-sw01
   mode: null
@@ -3319,7 +3319,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 109
   name: GigabitEthernet0/1/2
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 9
     name: dmi01-scranton-rtr01
   enabled: true
@@ -3346,7 +3346,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 110
   name: GigabitEthernet0/1/3
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 9
     name: dmi01-scranton-rtr01
   enabled: true
@@ -3373,7 +3373,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 111
   name: GigabitEthernet0/1/4
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 9
     name: dmi01-scranton-rtr01
   enabled: true
@@ -3400,7 +3400,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 112
   name: GigabitEthernet0/1/5
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 9
     name: dmi01-scranton-rtr01
   enabled: true
@@ -3427,7 +3427,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 113
   name: GigabitEthernet0/1/6
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 9
     name: dmi01-scranton-rtr01
   enabled: true
@@ -3454,7 +3454,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 114
   name: GigabitEthernet0/1/7
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 9
     name: dmi01-scranton-rtr01
   enabled: true
@@ -3481,7 +3481,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 115
   name: GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 9
     name: dmi01-scranton-rtr01
   enabled: true
@@ -3508,7 +3508,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 116
   name: Wlan-GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 9
     name: dmi01-scranton-rtr01
   enabled: true
@@ -3535,7 +3535,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 117
   name: Cellular0/2/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 9
     name: dmi01-scranton-rtr01
   enabled: true
@@ -3562,7 +3562,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 849
   name: Po1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 9
     name: dmi01-scranton-rtr01
   enabled: true
@@ -3589,7 +3589,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 118
   name: GigabitEthernet0/0/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 10
     name: dmi01-stamford-rtr01
   enabled: true
@@ -3620,7 +3620,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 119
   name: GigabitEthernet0/0/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 10
     name: dmi01-stamford-rtr01
   enabled: true
@@ -3647,7 +3647,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 120
   name: GigabitEthernet0/1/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 10
     name: dmi01-stamford-rtr01
   enabled: true
@@ -3659,7 +3659,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 629
     name: GigabitEthernet1/0/1
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 23
       name: dmi01-stamford-sw01
   mode: null
@@ -3682,7 +3682,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 121
   name: GigabitEthernet0/1/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 10
     name: dmi01-stamford-rtr01
   enabled: true
@@ -3694,7 +3694,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 630
     name: GigabitEthernet1/0/2
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 23
       name: dmi01-stamford-sw01
   mode: null
@@ -3717,7 +3717,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 122
   name: GigabitEthernet0/1/2
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 10
     name: dmi01-stamford-rtr01
   enabled: true
@@ -3744,7 +3744,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 123
   name: GigabitEthernet0/1/3
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 10
     name: dmi01-stamford-rtr01
   enabled: true
@@ -3771,7 +3771,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 124
   name: GigabitEthernet0/1/4
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 10
     name: dmi01-stamford-rtr01
   enabled: true
@@ -3798,7 +3798,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 125
   name: GigabitEthernet0/1/5
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 10
     name: dmi01-stamford-rtr01
   enabled: true
@@ -3825,7 +3825,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 126
   name: GigabitEthernet0/1/6
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 10
     name: dmi01-stamford-rtr01
   enabled: true
@@ -3852,7 +3852,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 127
   name: GigabitEthernet0/1/7
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 10
     name: dmi01-stamford-rtr01
   enabled: true
@@ -3879,7 +3879,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 128
   name: GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 10
     name: dmi01-stamford-rtr01
   enabled: true
@@ -3906,7 +3906,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 129
   name: Wlan-GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 10
     name: dmi01-stamford-rtr01
   enabled: true
@@ -3933,7 +3933,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 130
   name: Cellular0/2/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 10
     name: dmi01-stamford-rtr01
   enabled: true
@@ -3960,7 +3960,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 851
   name: Po1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 10
     name: dmi01-stamford-rtr01
   enabled: true
@@ -3987,7 +3987,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 131
   name: GigabitEthernet0/0/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 11
     name: dmi01-syracuse-rtr01
   enabled: true
@@ -4018,7 +4018,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 132
   name: GigabitEthernet0/0/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 11
     name: dmi01-syracuse-rtr01
   enabled: true
@@ -4045,7 +4045,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 133
   name: GigabitEthernet0/1/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 11
     name: dmi01-syracuse-rtr01
   enabled: true
@@ -4057,7 +4057,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 680
     name: GigabitEthernet1/0/1
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 24
       name: dmi01-syracuse-sw01
   mode: null
@@ -4080,7 +4080,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 134
   name: GigabitEthernet0/1/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 11
     name: dmi01-syracuse-rtr01
   enabled: true
@@ -4092,7 +4092,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 681
     name: GigabitEthernet1/0/2
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 24
       name: dmi01-syracuse-sw01
   mode: null
@@ -4115,7 +4115,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 135
   name: GigabitEthernet0/1/2
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 11
     name: dmi01-syracuse-rtr01
   enabled: true
@@ -4142,7 +4142,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 136
   name: GigabitEthernet0/1/3
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 11
     name: dmi01-syracuse-rtr01
   enabled: true
@@ -4169,7 +4169,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 137
   name: GigabitEthernet0/1/4
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 11
     name: dmi01-syracuse-rtr01
   enabled: true
@@ -4196,7 +4196,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 138
   name: GigabitEthernet0/1/5
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 11
     name: dmi01-syracuse-rtr01
   enabled: true
@@ -4223,7 +4223,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 139
   name: GigabitEthernet0/1/6
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 11
     name: dmi01-syracuse-rtr01
   enabled: true
@@ -4250,7 +4250,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 140
   name: GigabitEthernet0/1/7
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 11
     name: dmi01-syracuse-rtr01
   enabled: true
@@ -4277,7 +4277,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 141
   name: GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 11
     name: dmi01-syracuse-rtr01
   enabled: true
@@ -4304,7 +4304,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 142
   name: Wlan-GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 11
     name: dmi01-syracuse-rtr01
   enabled: true
@@ -4331,7 +4331,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 143
   name: Cellular0/2/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 11
     name: dmi01-syracuse-rtr01
   enabled: true
@@ -4358,7 +4358,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 853
   name: Po1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 11
     name: dmi01-syracuse-rtr01
   enabled: true
@@ -4385,7 +4385,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 144
   name: GigabitEthernet0/0/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 12
     name: dmi01-utica-rtr01
   enabled: true
@@ -4416,7 +4416,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 145
   name: GigabitEthernet0/0/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 12
     name: dmi01-utica-rtr01
   enabled: true
@@ -4443,7 +4443,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 146
   name: GigabitEthernet0/1/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 12
     name: dmi01-utica-rtr01
   enabled: true
@@ -4455,7 +4455,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 731
     name: GigabitEthernet1/0/1
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 25
       name: dmi01-utica-sw01
   mode: null
@@ -4478,7 +4478,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 147
   name: GigabitEthernet0/1/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 12
     name: dmi01-utica-rtr01
   enabled: true
@@ -4490,7 +4490,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 732
     name: GigabitEthernet1/0/2
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 25
       name: dmi01-utica-sw01
   mode: null
@@ -4513,7 +4513,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 148
   name: GigabitEthernet0/1/2
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 12
     name: dmi01-utica-rtr01
   enabled: true
@@ -4540,7 +4540,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 149
   name: GigabitEthernet0/1/3
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 12
     name: dmi01-utica-rtr01
   enabled: true
@@ -4567,7 +4567,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 150
   name: GigabitEthernet0/1/4
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 12
     name: dmi01-utica-rtr01
   enabled: true
@@ -4594,7 +4594,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 151
   name: GigabitEthernet0/1/5
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 12
     name: dmi01-utica-rtr01
   enabled: true
@@ -4621,7 +4621,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 152
   name: GigabitEthernet0/1/6
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 12
     name: dmi01-utica-rtr01
   enabled: true
@@ -4648,7 +4648,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 153
   name: GigabitEthernet0/1/7
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 12
     name: dmi01-utica-rtr01
   enabled: true
@@ -4675,7 +4675,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 154
   name: GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 12
     name: dmi01-utica-rtr01
   enabled: true
@@ -4702,7 +4702,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 155
   name: Wlan-GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 12
     name: dmi01-utica-rtr01
   enabled: true
@@ -4729,7 +4729,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 156
   name: Cellular0/2/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 12
     name: dmi01-utica-rtr01
   enabled: true
@@ -4756,7 +4756,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 855
   name: Po1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 12
     name: dmi01-utica-rtr01
   enabled: true
@@ -4783,7 +4783,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 157
   name: GigabitEthernet0/0/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 13
     name: dmi01-yonkers-rtr01
   enabled: true
@@ -4814,7 +4814,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 158
   name: GigabitEthernet0/0/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 13
     name: dmi01-yonkers-rtr01
   enabled: true
@@ -4841,7 +4841,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 159
   name: GigabitEthernet0/1/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 13
     name: dmi01-yonkers-rtr01
   enabled: true
@@ -4853,7 +4853,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 782
     name: GigabitEthernet1/0/1
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 26
       name: dmi01-yonkers-sw01
   mode: null
@@ -4876,7 +4876,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 160
   name: GigabitEthernet0/1/1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 13
     name: dmi01-yonkers-rtr01
   enabled: true
@@ -4888,7 +4888,7 @@ output:
   - !!python/object:annetbox.common.models.InterfaceConnectedEndpoint
     id: 783
     name: GigabitEthernet1/0/2
-    device: !!python/object:annetbox.common.models.Entity
+    device: !!python/object:annetbox.common.models.DeviceBrief
       id: 26
       name: dmi01-yonkers-sw01
   mode: null
@@ -4911,7 +4911,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 161
   name: GigabitEthernet0/1/2
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 13
     name: dmi01-yonkers-rtr01
   enabled: true
@@ -4938,7 +4938,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 162
   name: GigabitEthernet0/1/3
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 13
     name: dmi01-yonkers-rtr01
   enabled: true
@@ -4965,7 +4965,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 163
   name: GigabitEthernet0/1/4
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 13
     name: dmi01-yonkers-rtr01
   enabled: true
@@ -4992,7 +4992,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 164
   name: GigabitEthernet0/1/5
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 13
     name: dmi01-yonkers-rtr01
   enabled: true
@@ -5019,7 +5019,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 165
   name: GigabitEthernet0/1/6
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 13
     name: dmi01-yonkers-rtr01
   enabled: true
@@ -5046,7 +5046,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 166
   name: GigabitEthernet0/1/7
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 13
     name: dmi01-yonkers-rtr01
   enabled: true
@@ -5073,7 +5073,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 167
   name: GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 13
     name: dmi01-yonkers-rtr01
   enabled: true
@@ -5100,7 +5100,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 168
   name: Wlan-GigabitEthernet0/1/8
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 13
     name: dmi01-yonkers-rtr01
   enabled: true
@@ -5127,7 +5127,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 169
   name: Cellular0/2/0
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 13
     name: dmi01-yonkers-rtr01
   enabled: true
@@ -5154,7 +5154,7 @@ output:
 - !!python/object:annetbox.v37.views.InterfaceV37
   id: 857
   name: Po1
-  device: !!python/object:annetbox.common.models.Entity
+  device: !!python/object:annetbox.common.models.DeviceBrief
     id: 13
     name: dmi01-yonkers-rtr01
   enabled: true

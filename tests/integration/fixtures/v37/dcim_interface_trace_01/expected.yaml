@@ -21,7 +21,7 @@ output:
     display: GigabitEthernet0/0/1
     cable: 23
     name: GigabitEthernet0/0/1
-    device: !!python/object:annetbox.v37.models.Entity
+    device: !!python/object:annetbox.v37.models.DeviceBrief
       id: 3
       name: dmi01-binghamton-rtr01
       display: dmi01-binghamton-rtr01

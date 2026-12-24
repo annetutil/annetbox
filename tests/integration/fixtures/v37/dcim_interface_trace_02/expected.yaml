@@ -21,7 +21,7 @@ output:
     display: GigabitEthernet0/0/0
     cable: 1
     name: GigabitEthernet0/0/0
-    device: !!python/object:annetbox.v37.models.Entity
+    device: !!python/object:annetbox.v37.models.DeviceBrief
       id: 13
       name: dmi01-yonkers-rtr01
       display: dmi01-yonkers-rtr01
