@@ -1,0 +1,43 @@
+# AUTO-GENERATED - DO NOT EDIT
+# This file is generated from definitions.yaml
+# To regenerate: python -m tests.integration.generate_fixtures
+
+definition:
+  id: dcim_console_ports_unnamed_01
+  method: dcim_console_ports
+  args:
+    device_id: &id001
+    - 98
+    limit: 5
+call:
+  client_call: dcim_console_ports
+  client_call_args: []
+  client_call_kwargs:
+    device_id: *id001
+    limit: 5
+output: !!python/object:annetbox.base.models.PagingResponse
+  next: null
+  previous: null
+  count: 1
+  results:
+  - !!python/object:annetbox.v42.models.ConsolePort
+    id: 34
+    name: Console
+    display: Console
+    url: http://localhost:8042/api/dcim/console-ports/34/
+    cable: null
+    device: !!python/object:annetbox.v42.models.DeviceBrief
+      id: 98
+      name: null
+      display: r105-torsw:1
+      url: http://localhost:8042/api/dcim/devices/98/
+    label: ''
+    type: !!python/object:annetbox.v42.models.InterfaceType
+      value: rj-45
+      label: RJ-45
+    description: ''
+    link_peers: []
+    link_peers_type: null
+    connected_endpoints: null
+    created: 2021-12-30 00:00:00+00:00
+    last_updated: 2021-12-30 16:09:49.632000+00:00

@@ -1,0 +1,197 @@
+# AUTO-GENERATED - DO NOT EDIT
+# This file is generated from definitions.yaml
+# To regenerate: python -m tests.integration.generate_fixtures
+
+definition:
+  id: dcim_interfaces_unnamed_01
+  method: dcim_interfaces
+  args:
+    device_id: &id001
+    - 98
+    limit: 5
+call:
+  client_call: dcim_interfaces
+  client_call_args: []
+  client_call_kwargs:
+    device_id: *id001
+    limit: 5
+output: !!python/object:annetbox.base.models.PagingResponse
+  next: http://localhost:8041/api/dcim/interfaces/?device_id=98&limit=5&offset=5
+  previous: null
+  count: 55
+  results:
+  - !!python/object:annetbox.v41.models.Interface
+    id: 1114
+    name: et-1/0/48
+    display: et-1/0/48
+    url: http://localhost:8041/api/dcim/interfaces/1114/
+    cable: null
+    cable_end: ''
+    device: !!python/object:annetbox.v41.models.DeviceBrief
+      id: 98
+      name: null
+      display: r105-torsw:1 (98)
+      url: http://localhost:8041/api/dcim/devices/98/
+    label: ''
+    link_peers: []
+    link_peers_type: null
+    enabled: true
+    type: !!python/object:annetbox.v41.models.InterfaceType
+      value: 40gbase-x-qsfpp
+      label: QSFP+ (40GE)
+    description: ''
+    connected_endpoints: null
+    mode: null
+    untagged_vlan: null
+    tagged_vlans: []
+    created: 2021-12-30 00:00:00+00:00
+    last_updated: 2021-12-30 16:21:50.210000+00:00
+    vrf: null
+    mgmt_only: false
+    lag: null
+    mtu: null
+    tags: []
+    speed: null
+    custom_fields: {}
+    count_ipaddresses: 0
+    count_fhrp_groups: 0
+  - !!python/object:annetbox.v41.models.Interface
+    id: 1115
+    name: et-1/0/49
+    display: et-1/0/49
+    url: http://localhost:8041/api/dcim/interfaces/1115/
+    cable: null
+    cable_end: ''
+    device: !!python/object:annetbox.v41.models.DeviceBrief
+      id: 98
+      name: null
+      display: r105-torsw:1 (98)
+      url: http://localhost:8041/api/dcim/devices/98/
+    label: ''
+    link_peers: []
+    link_peers_type: null
+    enabled: true
+    type: !!python/object:annetbox.v41.models.InterfaceType
+      value: 40gbase-x-qsfpp
+      label: QSFP+ (40GE)
+    description: ''
+    connected_endpoints: null
+    mode: null
+    untagged_vlan: null
+    tagged_vlans: []
+    created: 2021-12-30 00:00:00+00:00
+    last_updated: 2021-12-30 16:21:50.344000+00:00
+    vrf: null
+    mgmt_only: false
+    lag: null
+    mtu: null
+    tags: []
+    speed: null
+    custom_fields: {}
+    count_ipaddresses: 0
+    count_fhrp_groups: 0
+  - !!python/object:annetbox.v41.models.Interface
+    id: 1116
+    name: et-1/0/50
+    display: et-1/0/50
+    url: http://localhost:8041/api/dcim/interfaces/1116/
+    cable: null
+    cable_end: ''
+    device: !!python/object:annetbox.v41.models.DeviceBrief
+      id: 98
+      name: null
+      display: r105-torsw:1 (98)
+      url: http://localhost:8041/api/dcim/devices/98/
+    label: ''
+    link_peers: []
+    link_peers_type: null
+    enabled: true
+    type: !!python/object:annetbox.v41.models.InterfaceType
+      value: 40gbase-x-qsfpp
+      label: QSFP+ (40GE)
+    description: ''
+    connected_endpoints: null
+    mode: null
+    untagged_vlan: null
+    tagged_vlans: []
+    created: 2021-12-30 00:00:00+00:00
+    last_updated: 2021-12-30 16:21:50.474000+00:00
+    vrf: null
+    mgmt_only: false
+    lag: null
+    mtu: null
+    tags: []
+    speed: null
+    custom_fields: {}
+    count_ipaddresses: 0
+    count_fhrp_groups: 0
+  - !!python/object:annetbox.v41.models.Interface
+    id: 1117
+    name: et-1/0/51
+    display: et-1/0/51
+    url: http://localhost:8041/api/dcim/interfaces/1117/
+    cable: null
+    cable_end: ''
+    device: !!python/object:annetbox.v41.models.DeviceBrief
+      id: 98
+      name: null
+      display: r105-torsw:1 (98)
+      url: http://localhost:8041/api/dcim/devices/98/
+    label: ''
+    link_peers: []
+    link_peers_type: null
+    enabled: true
+    type: !!python/object:annetbox.v41.models.InterfaceType
+      value: 40gbase-x-qsfpp
+      label: QSFP+ (40GE)
+    description: ''
+    connected_endpoints: null
+    mode: null
+    untagged_vlan: null
+    tagged_vlans: []
+    created: 2021-12-30 00:00:00+00:00
+    last_updated: 2021-12-30 16:21:50.602000+00:00
+    vrf: null
+    mgmt_only: false
+    lag: null
+    mtu: null
+    tags: []
+    speed: null
+    custom_fields: {}
+    count_ipaddresses: 0
+    count_fhrp_groups: 0
+  - !!python/object:annetbox.v41.models.Interface
+    id: 1118
+    name: et-1/0/52
+    display: et-1/0/52
+    url: http://localhost:8041/api/dcim/interfaces/1118/
+    cable: null
+    cable_end: ''
+    device: !!python/object:annetbox.v41.models.DeviceBrief
+      id: 98
+      name: null
+      display: r105-torsw:1 (98)
+      url: http://localhost:8041/api/dcim/devices/98/
+    label: ''
+    link_peers: []
+    link_peers_type: null
+    enabled: true
+    type: !!python/object:annetbox.v41.models.InterfaceType
+      value: 40gbase-x-qsfpp
+      label: QSFP+ (40GE)
+    description: ''
+    connected_endpoints: null
+    mode: null
+    untagged_vlan: null
+    tagged_vlans: []
+    created: 2021-12-30 00:00:00+00:00
+    last_updated: 2021-12-30 16:21:50.731000+00:00
+    vrf: null
+    mgmt_only: false
+    lag: null
+    mtu: null
+    tags: []
+    speed: null
+    custom_fields: {}
+    count_ipaddresses: 0
+    count_fhrp_groups: 0

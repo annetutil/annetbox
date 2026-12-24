@@ -87,6 +87,12 @@ test_cases:
     sha256: c4111d024e674f306c31b5a07b33411c2557a7a7e3657e2d35037f40632f821f
   - path: expected.yaml
     sha256: 4168a6aec12ed2b7dfdc486a571720c2c977b81115b603a922c2cfeb92e81165
+- test_case: dcim_console_ports_unnamed_01
+  files:
+  - path: cassette.yaml
+    sha256: bf4faac0e0dd2d99b0f0fe20d449aa61002158336189ea4aed255ac6c5863772
+  - path: expected.yaml
+    sha256: ee72b14a682a71c8627566de389235d370721e5e799beb090f8497834ce71083
 - test_case: dcim_device_01
   files:
   - path: cassette.yaml
@@ -129,6 +135,12 @@ test_cases:
     sha256: c28f9be996e207661e052078f82985d51b56b5f0307e35541f9ffbd3c0fc6deb
   - path: expected.yaml
     sha256: 7874f4ef0169a586cf761c9eca987484ff5d9fea528af0bba5cea2850c3c65db
+- test_case: dcim_interfaces_unnamed_01
+  files:
+  - path: cassette.yaml
+    sha256: 46ee85d6311764bc7a6417d00905e293bbbc19a72414a1c872016500c6bffa73
+  - path: expected.yaml
+    sha256: 081a27e9c5b247eb2911ca7b8f1734e24da41169b86c7cdd44499c86d6f383c8
 - test_case: dcim_location_01
   files:
   - path: cassette.yaml
@@ -247,4 +259,4 @@ test_cases:
     sha256: bf42c75ed0e8ca23aa9c365aba48b7793407e174174ea95c0faecc40c36dc326
   - path: expected.yaml
     sha256: 48c1c02fe57c79eef48063dcbaf530f25d26e73673e9cd7e95c9a5b1fbd07375
-sha256: 847ef5f8291ff3f98e90b73832b339d840cad30eee36418ccd9ddff4f2af0a7e
+sha256: 9bc64370e8d2a1850011ea307f8623212817f528c6569002a163f9943c1b3687
