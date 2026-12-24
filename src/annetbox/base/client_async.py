@@ -125,8 +125,11 @@ class NoneAwareAiohttpMethod(AiohttpMethod):
         raise ServerWithBodyError(response.status, body=body)
 
     async def _pre_process_request(self, request: HttpRequest) -> HttpRequest:
+        # aiohttp rejects bool in a query, send it as the sync client does
         request.query_params = {
-            k: v for k, v in request.query_params.items() if v is not None
+            k: str(v) if isinstance(v, bool) else v
+            for k, v in request.query_params.items()
+            if v is not None
         }
         return request
 
