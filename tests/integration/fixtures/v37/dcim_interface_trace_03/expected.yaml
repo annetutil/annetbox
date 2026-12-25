@@ -21,7 +21,7 @@ output:
     display: xe-0/0/0
     cable: 120
     name: xe-0/0/0
-    device: !!python/object:annetbox.v37.models.Entity
+    device: !!python/object:annetbox.v37.models.DeviceBrief
       id: 95
       name: ncsu118-distswitch1
       display: ncsu118-distswitch1
@@ -45,7 +45,7 @@ output:
     display: Port 1
     cable: 120
     name: Port 1
-    device: !!python/object:annetbox.v37.models.Entity
+    device: !!python/object:annetbox.v37.models.DeviceBrief
       id: 92
       name: PP:MDF
       display: PP:MDF
@@ -60,7 +60,7 @@ output:
     display: Rear Splice
     cable: 92
     name: Rear Splice
-    device: !!python/object:annetbox.v37.models.Entity
+    device: !!python/object:annetbox.v37.models.DeviceBrief
       id: 92
       name: PP:MDF
       display: PP:MDF
@@ -123,7 +123,7 @@ output:
     display: Rear Splice
     cable: 91
     name: Rear Splice
-    device: !!python/object:annetbox.v37.models.Entity
+    device: !!python/object:annetbox.v37.models.DeviceBrief
       id: 89
       name: PP:B118
       display: PP:B118
@@ -138,7 +138,7 @@ output:
     display: Port 1
     cable: 108
     name: Port 1
-    device: !!python/object:annetbox.v37.models.Entity
+    device: !!python/object:annetbox.v37.models.DeviceBrief
       id: 89
       name: PP:B118
       display: PP:B118
@@ -162,7 +162,7 @@ output:
     display: xe-0/0/2
     cable: 108
     name: xe-0/0/2
-    device: !!python/object:annetbox.v37.models.Entity
+    device: !!python/object:annetbox.v37.models.DeviceBrief
       id: 96
       name: ncsu-coreswitch1
       display: ncsu-coreswitch1

@@ -1,0 +1,41 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+    method: GET
+    uri: http://localhost:8041/api/dcim/console-ports/?device_id=98&limit=5&offset=0
+  response:
+    body:
+      string: '{"count":1,"next":null,"previous":null,"results":[{"id":34,"url":"http://localhost:8041/api/dcim/console-ports/34/","display_url":"http://localhost:8041/dcim/console-ports/34/","display":"Console","device":{"id":98,"url":"http://localhost:8041/api/dcim/devices/98/","display":"r105-torsw:1
+        (98)","name":null,"description":""},"module":null,"name":"Console","label":"","type":{"value":"rj-45","label":"RJ-45"},"speed":null,"description":"","mark_connected":false,"cable":null,"cable_end":"","link_peers":[],"link_peers_type":null,"connected_endpoints":null,"connected_endpoints_type":null,"connected_endpoints_reachable":null,"tags":[],"custom_fields":{},"created":"2021-12-30T00:00:00Z","last_updated":"2021-12-30T16:09:49.632000Z","_occupied":false}]}'
+    headers:
+      Allow:
+      - GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, TRACE
+      Content-Language:
+      - en
+      Content-Length:
+      - '752'
+      Content-Type:
+      - application/json
+      Cross-Origin-Opener-Policy:
+      - same-origin
+      Referrer-Policy:
+      - same-origin
+      Server:
+      - Unit/1.33.0
+      Vary:
+      - HX-Request, Accept-Language, Cookie, origin
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+    status:
+      code: 200
+      message: OK
+version: 1

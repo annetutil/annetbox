@@ -41,7 +41,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#7'
       url: http://localhost:8041/api/dcim/cables/7/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 1
       name: dmi01-akron-rtr01
       display: dmi01-akron-rtr01
@@ -103,7 +103,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#21'
       url: http://localhost:8041/api/dcim/cables/21/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 1
       name: dmi01-akron-rtr01
       display: dmi01-akron-rtr01
@@ -158,7 +158,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#35'
       url: http://localhost:8041/api/dcim/cables/35/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 1
       name: dmi01-akron-rtr01
       display: dmi01-akron-rtr01
@@ -174,7 +174,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#35'
         url: http://localhost:8041/api/dcim/cables/35/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 14
         name: dmi01-akron-sw01
         display: dmi01-akron-sw01
@@ -193,7 +193,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/1
       display: GigabitEthernet1/0/1
       url: http://localhost:8041/api/dcim/interfaces/170/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 14
         name: dmi01-akron-sw01
         display: dmi01-akron-sw01
@@ -232,7 +232,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#36'
       url: http://localhost:8041/api/dcim/cables/36/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 1
       name: dmi01-akron-rtr01
       display: dmi01-akron-rtr01
@@ -248,7 +248,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#36'
         url: http://localhost:8041/api/dcim/cables/36/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 14
         name: dmi01-akron-sw01
         display: dmi01-akron-sw01
@@ -267,7 +267,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/2
       display: GigabitEthernet1/0/2
       url: http://localhost:8041/api/dcim/interfaces/171/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 14
         name: dmi01-akron-sw01
         display: dmi01-akron-sw01
@@ -302,7 +302,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/5/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 1
       name: dmi01-akron-rtr01
       display: dmi01-akron-rtr01
@@ -337,7 +337,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/6/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 1
       name: dmi01-akron-rtr01
       display: dmi01-akron-rtr01
@@ -372,7 +372,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/7/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 1
       name: dmi01-akron-rtr01
       display: dmi01-akron-rtr01
@@ -407,7 +407,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/8/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 1
       name: dmi01-akron-rtr01
       display: dmi01-akron-rtr01
@@ -442,7 +442,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/9/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 1
       name: dmi01-akron-rtr01
       display: dmi01-akron-rtr01
@@ -477,7 +477,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/10/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 1
       name: dmi01-akron-rtr01
       display: dmi01-akron-rtr01
@@ -512,7 +512,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/11/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 1
       name: dmi01-akron-rtr01
       display: dmi01-akron-rtr01
@@ -547,7 +547,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/12/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 1
       name: dmi01-akron-rtr01
       display: dmi01-akron-rtr01
@@ -582,7 +582,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/13/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 1
       name: dmi01-akron-rtr01
       display: dmi01-akron-rtr01
@@ -617,7 +617,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/833/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 1
       name: dmi01-akron-rtr01
       display: dmi01-akron-rtr01
@@ -656,7 +656,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#4'
       url: http://localhost:8041/api/dcim/cables/4/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 2
       name: dmi01-albany-rtr01
       display: dmi01-albany-rtr01
@@ -718,7 +718,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#22'
       url: http://localhost:8041/api/dcim/cables/22/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 2
       name: dmi01-albany-rtr01
       display: dmi01-albany-rtr01
@@ -773,7 +773,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#37'
       url: http://localhost:8041/api/dcim/cables/37/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 2
       name: dmi01-albany-rtr01
       display: dmi01-albany-rtr01
@@ -789,7 +789,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#37'
         url: http://localhost:8041/api/dcim/cables/37/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 15
         name: dmi01-albany-sw01
         display: dmi01-albany-sw01
@@ -808,7 +808,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/1
       display: GigabitEthernet1/0/1
       url: http://localhost:8041/api/dcim/interfaces/221/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 15
         name: dmi01-albany-sw01
         display: dmi01-albany-sw01
@@ -847,7 +847,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#38'
       url: http://localhost:8041/api/dcim/cables/38/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 2
       name: dmi01-albany-rtr01
       display: dmi01-albany-rtr01
@@ -863,7 +863,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#38'
         url: http://localhost:8041/api/dcim/cables/38/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 15
         name: dmi01-albany-sw01
         display: dmi01-albany-sw01
@@ -882,7 +882,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/2
       display: GigabitEthernet1/0/2
       url: http://localhost:8041/api/dcim/interfaces/222/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 15
         name: dmi01-albany-sw01
         display: dmi01-albany-sw01
@@ -917,7 +917,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/18/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 2
       name: dmi01-albany-rtr01
       display: dmi01-albany-rtr01
@@ -952,7 +952,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/19/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 2
       name: dmi01-albany-rtr01
       display: dmi01-albany-rtr01
@@ -987,7 +987,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/20/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 2
       name: dmi01-albany-rtr01
       display: dmi01-albany-rtr01
@@ -1022,7 +1022,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/21/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 2
       name: dmi01-albany-rtr01
       display: dmi01-albany-rtr01
@@ -1057,7 +1057,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/22/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 2
       name: dmi01-albany-rtr01
       display: dmi01-albany-rtr01
@@ -1092,7 +1092,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/23/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 2
       name: dmi01-albany-rtr01
       display: dmi01-albany-rtr01
@@ -1127,7 +1127,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/24/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 2
       name: dmi01-albany-rtr01
       display: dmi01-albany-rtr01
@@ -1162,7 +1162,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/25/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 2
       name: dmi01-albany-rtr01
       display: dmi01-albany-rtr01
@@ -1197,7 +1197,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/26/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 2
       name: dmi01-albany-rtr01
       display: dmi01-albany-rtr01
@@ -1232,7 +1232,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/835/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 2
       name: dmi01-albany-rtr01
       display: dmi01-albany-rtr01
@@ -1271,7 +1271,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#12'
       url: http://localhost:8041/api/dcim/cables/12/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 3
       name: dmi01-binghamton-rtr01
       display: dmi01-binghamton-rtr01
@@ -1333,7 +1333,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#23'
       url: http://localhost:8041/api/dcim/cables/23/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 3
       name: dmi01-binghamton-rtr01
       display: dmi01-binghamton-rtr01
@@ -1388,7 +1388,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#39'
       url: http://localhost:8041/api/dcim/cables/39/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 3
       name: dmi01-binghamton-rtr01
       display: dmi01-binghamton-rtr01
@@ -1404,7 +1404,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#39'
         url: http://localhost:8041/api/dcim/cables/39/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 16
         name: dmi01-binghamton-sw01
         display: dmi01-binghamton-sw01
@@ -1423,7 +1423,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/1
       display: GigabitEthernet1/0/1
       url: http://localhost:8041/api/dcim/interfaces/272/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 16
         name: dmi01-binghamton-sw01
         display: dmi01-binghamton-sw01
@@ -1462,7 +1462,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#40'
       url: http://localhost:8041/api/dcim/cables/40/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 3
       name: dmi01-binghamton-rtr01
       display: dmi01-binghamton-rtr01
@@ -1478,7 +1478,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#40'
         url: http://localhost:8041/api/dcim/cables/40/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 16
         name: dmi01-binghamton-sw01
         display: dmi01-binghamton-sw01
@@ -1497,7 +1497,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/2
       display: GigabitEthernet1/0/2
       url: http://localhost:8041/api/dcim/interfaces/273/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 16
         name: dmi01-binghamton-sw01
         display: dmi01-binghamton-sw01
@@ -1532,7 +1532,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/31/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 3
       name: dmi01-binghamton-rtr01
       display: dmi01-binghamton-rtr01
@@ -1567,7 +1567,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/32/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 3
       name: dmi01-binghamton-rtr01
       display: dmi01-binghamton-rtr01
@@ -1602,7 +1602,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/33/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 3
       name: dmi01-binghamton-rtr01
       display: dmi01-binghamton-rtr01
@@ -1637,7 +1637,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/34/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 3
       name: dmi01-binghamton-rtr01
       display: dmi01-binghamton-rtr01
@@ -1672,7 +1672,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/35/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 3
       name: dmi01-binghamton-rtr01
       display: dmi01-binghamton-rtr01
@@ -1707,7 +1707,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/36/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 3
       name: dmi01-binghamton-rtr01
       display: dmi01-binghamton-rtr01
@@ -1742,7 +1742,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/37/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 3
       name: dmi01-binghamton-rtr01
       display: dmi01-binghamton-rtr01
@@ -1777,7 +1777,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/38/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 3
       name: dmi01-binghamton-rtr01
       display: dmi01-binghamton-rtr01
@@ -1812,7 +1812,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/39/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 3
       name: dmi01-binghamton-rtr01
       display: dmi01-binghamton-rtr01
@@ -1847,7 +1847,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/837/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 3
       name: dmi01-binghamton-rtr01
       display: dmi01-binghamton-rtr01
@@ -1886,7 +1886,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#14'
       url: http://localhost:8041/api/dcim/cables/14/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 4
       name: dmi01-buffalo-rtr01
       display: dmi01-buffalo-rtr01
@@ -1948,7 +1948,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#24'
       url: http://localhost:8041/api/dcim/cables/24/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 4
       name: dmi01-buffalo-rtr01
       display: dmi01-buffalo-rtr01
@@ -2003,7 +2003,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#41'
       url: http://localhost:8041/api/dcim/cables/41/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 4
       name: dmi01-buffalo-rtr01
       display: dmi01-buffalo-rtr01
@@ -2019,7 +2019,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#41'
         url: http://localhost:8041/api/dcim/cables/41/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 17
         name: dmi01-buffalo-sw01
         display: dmi01-buffalo-sw01
@@ -2038,7 +2038,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/1
       display: GigabitEthernet1/0/1
       url: http://localhost:8041/api/dcim/interfaces/323/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 17
         name: dmi01-buffalo-sw01
         display: dmi01-buffalo-sw01
@@ -2077,7 +2077,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#42'
       url: http://localhost:8041/api/dcim/cables/42/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 4
       name: dmi01-buffalo-rtr01
       display: dmi01-buffalo-rtr01
@@ -2093,7 +2093,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#42'
         url: http://localhost:8041/api/dcim/cables/42/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 17
         name: dmi01-buffalo-sw01
         display: dmi01-buffalo-sw01
@@ -2112,7 +2112,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/2
       display: GigabitEthernet1/0/2
       url: http://localhost:8041/api/dcim/interfaces/324/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 17
         name: dmi01-buffalo-sw01
         display: dmi01-buffalo-sw01
@@ -2147,7 +2147,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/44/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 4
       name: dmi01-buffalo-rtr01
       display: dmi01-buffalo-rtr01
@@ -2182,7 +2182,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/45/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 4
       name: dmi01-buffalo-rtr01
       display: dmi01-buffalo-rtr01
@@ -2217,7 +2217,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/46/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 4
       name: dmi01-buffalo-rtr01
       display: dmi01-buffalo-rtr01
@@ -2252,7 +2252,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/47/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 4
       name: dmi01-buffalo-rtr01
       display: dmi01-buffalo-rtr01
@@ -2287,7 +2287,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/48/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 4
       name: dmi01-buffalo-rtr01
       display: dmi01-buffalo-rtr01
@@ -2322,7 +2322,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/49/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 4
       name: dmi01-buffalo-rtr01
       display: dmi01-buffalo-rtr01
@@ -2357,7 +2357,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/50/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 4
       name: dmi01-buffalo-rtr01
       display: dmi01-buffalo-rtr01
@@ -2392,7 +2392,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/51/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 4
       name: dmi01-buffalo-rtr01
       display: dmi01-buffalo-rtr01
@@ -2427,7 +2427,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/52/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 4
       name: dmi01-buffalo-rtr01
       display: dmi01-buffalo-rtr01
@@ -2462,7 +2462,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/839/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 4
       name: dmi01-buffalo-rtr01
       display: dmi01-buffalo-rtr01
@@ -2501,7 +2501,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#5'
       url: http://localhost:8041/api/dcim/cables/5/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 5
       name: dmi01-camden-rtr01
       display: dmi01-camden-rtr01
@@ -2563,7 +2563,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#25'
       url: http://localhost:8041/api/dcim/cables/25/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 5
       name: dmi01-camden-rtr01
       display: dmi01-camden-rtr01
@@ -2618,7 +2618,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#43'
       url: http://localhost:8041/api/dcim/cables/43/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 5
       name: dmi01-camden-rtr01
       display: dmi01-camden-rtr01
@@ -2634,7 +2634,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#43'
         url: http://localhost:8041/api/dcim/cables/43/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 18
         name: dmi01-camden-sw01
         display: dmi01-camden-sw01
@@ -2653,7 +2653,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/1
       display: GigabitEthernet1/0/1
       url: http://localhost:8041/api/dcim/interfaces/374/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 18
         name: dmi01-camden-sw01
         display: dmi01-camden-sw01
@@ -2692,7 +2692,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#44'
       url: http://localhost:8041/api/dcim/cables/44/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 5
       name: dmi01-camden-rtr01
       display: dmi01-camden-rtr01
@@ -2708,7 +2708,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#44'
         url: http://localhost:8041/api/dcim/cables/44/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 18
         name: dmi01-camden-sw01
         display: dmi01-camden-sw01
@@ -2727,7 +2727,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/2
       display: GigabitEthernet1/0/2
       url: http://localhost:8041/api/dcim/interfaces/375/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 18
         name: dmi01-camden-sw01
         display: dmi01-camden-sw01
@@ -2762,7 +2762,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/57/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 5
       name: dmi01-camden-rtr01
       display: dmi01-camden-rtr01
@@ -2797,7 +2797,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/58/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 5
       name: dmi01-camden-rtr01
       display: dmi01-camden-rtr01
@@ -2832,7 +2832,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/59/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 5
       name: dmi01-camden-rtr01
       display: dmi01-camden-rtr01
@@ -2867,7 +2867,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/60/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 5
       name: dmi01-camden-rtr01
       display: dmi01-camden-rtr01
@@ -2902,7 +2902,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/61/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 5
       name: dmi01-camden-rtr01
       display: dmi01-camden-rtr01
@@ -2937,7 +2937,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/62/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 5
       name: dmi01-camden-rtr01
       display: dmi01-camden-rtr01
@@ -2972,7 +2972,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/63/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 5
       name: dmi01-camden-rtr01
       display: dmi01-camden-rtr01
@@ -3007,7 +3007,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/64/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 5
       name: dmi01-camden-rtr01
       display: dmi01-camden-rtr01
@@ -3042,7 +3042,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/65/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 5
       name: dmi01-camden-rtr01
       display: dmi01-camden-rtr01
@@ -3077,7 +3077,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/841/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 5
       name: dmi01-camden-rtr01
       display: dmi01-camden-rtr01
@@ -3116,7 +3116,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#8'
       url: http://localhost:8041/api/dcim/cables/8/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 6
       name: dmi01-nashua-rtr01
       display: dmi01-nashua-rtr01
@@ -3178,7 +3178,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#26'
       url: http://localhost:8041/api/dcim/cables/26/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 6
       name: dmi01-nashua-rtr01
       display: dmi01-nashua-rtr01
@@ -3233,7 +3233,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#45'
       url: http://localhost:8041/api/dcim/cables/45/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 6
       name: dmi01-nashua-rtr01
       display: dmi01-nashua-rtr01
@@ -3249,7 +3249,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#45'
         url: http://localhost:8041/api/dcim/cables/45/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 19
         name: dmi01-nashua-sw01
         display: dmi01-nashua-sw01
@@ -3268,7 +3268,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/1
       display: GigabitEthernet1/0/1
       url: http://localhost:8041/api/dcim/interfaces/425/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 19
         name: dmi01-nashua-sw01
         display: dmi01-nashua-sw01
@@ -3307,7 +3307,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#46'
       url: http://localhost:8041/api/dcim/cables/46/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 6
       name: dmi01-nashua-rtr01
       display: dmi01-nashua-rtr01
@@ -3323,7 +3323,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#46'
         url: http://localhost:8041/api/dcim/cables/46/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 19
         name: dmi01-nashua-sw01
         display: dmi01-nashua-sw01
@@ -3342,7 +3342,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/2
       display: GigabitEthernet1/0/2
       url: http://localhost:8041/api/dcim/interfaces/426/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 19
         name: dmi01-nashua-sw01
         display: dmi01-nashua-sw01
@@ -3377,7 +3377,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/70/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 6
       name: dmi01-nashua-rtr01
       display: dmi01-nashua-rtr01
@@ -3412,7 +3412,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/71/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 6
       name: dmi01-nashua-rtr01
       display: dmi01-nashua-rtr01
@@ -3447,7 +3447,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/72/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 6
       name: dmi01-nashua-rtr01
       display: dmi01-nashua-rtr01
@@ -3482,7 +3482,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/73/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 6
       name: dmi01-nashua-rtr01
       display: dmi01-nashua-rtr01
@@ -3517,7 +3517,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/74/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 6
       name: dmi01-nashua-rtr01
       display: dmi01-nashua-rtr01
@@ -3552,7 +3552,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/75/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 6
       name: dmi01-nashua-rtr01
       display: dmi01-nashua-rtr01
@@ -3587,7 +3587,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/76/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 6
       name: dmi01-nashua-rtr01
       display: dmi01-nashua-rtr01
@@ -3622,7 +3622,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/77/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 6
       name: dmi01-nashua-rtr01
       display: dmi01-nashua-rtr01
@@ -3657,7 +3657,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/78/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 6
       name: dmi01-nashua-rtr01
       display: dmi01-nashua-rtr01
@@ -3692,7 +3692,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/843/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 6
       name: dmi01-nashua-rtr01
       display: dmi01-nashua-rtr01
@@ -3731,7 +3731,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#10'
       url: http://localhost:8041/api/dcim/cables/10/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 7
       name: dmi01-pittsfield-rtr01
       display: dmi01-pittsfield-rtr01
@@ -3793,7 +3793,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#27'
       url: http://localhost:8041/api/dcim/cables/27/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 7
       name: dmi01-pittsfield-rtr01
       display: dmi01-pittsfield-rtr01
@@ -3848,7 +3848,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#47'
       url: http://localhost:8041/api/dcim/cables/47/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 7
       name: dmi01-pittsfield-rtr01
       display: dmi01-pittsfield-rtr01
@@ -3864,7 +3864,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#47'
         url: http://localhost:8041/api/dcim/cables/47/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 20
         name: dmi01-pittsfield-sw01
         display: dmi01-pittsfield-sw01
@@ -3883,7 +3883,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/1
       display: GigabitEthernet1/0/1
       url: http://localhost:8041/api/dcim/interfaces/476/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 20
         name: dmi01-pittsfield-sw01
         display: dmi01-pittsfield-sw01
@@ -3922,7 +3922,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#48'
       url: http://localhost:8041/api/dcim/cables/48/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 7
       name: dmi01-pittsfield-rtr01
       display: dmi01-pittsfield-rtr01
@@ -3938,7 +3938,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#48'
         url: http://localhost:8041/api/dcim/cables/48/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 20
         name: dmi01-pittsfield-sw01
         display: dmi01-pittsfield-sw01
@@ -3957,7 +3957,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/2
       display: GigabitEthernet1/0/2
       url: http://localhost:8041/api/dcim/interfaces/477/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 20
         name: dmi01-pittsfield-sw01
         display: dmi01-pittsfield-sw01
@@ -3992,7 +3992,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/83/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 7
       name: dmi01-pittsfield-rtr01
       display: dmi01-pittsfield-rtr01
@@ -4027,7 +4027,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/84/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 7
       name: dmi01-pittsfield-rtr01
       display: dmi01-pittsfield-rtr01
@@ -4062,7 +4062,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/85/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 7
       name: dmi01-pittsfield-rtr01
       display: dmi01-pittsfield-rtr01
@@ -4097,7 +4097,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/86/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 7
       name: dmi01-pittsfield-rtr01
       display: dmi01-pittsfield-rtr01
@@ -4132,7 +4132,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/87/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 7
       name: dmi01-pittsfield-rtr01
       display: dmi01-pittsfield-rtr01
@@ -4167,7 +4167,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/88/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 7
       name: dmi01-pittsfield-rtr01
       display: dmi01-pittsfield-rtr01
@@ -4202,7 +4202,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/89/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 7
       name: dmi01-pittsfield-rtr01
       display: dmi01-pittsfield-rtr01
@@ -4237,7 +4237,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/90/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 7
       name: dmi01-pittsfield-rtr01
       display: dmi01-pittsfield-rtr01
@@ -4272,7 +4272,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/91/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 7
       name: dmi01-pittsfield-rtr01
       display: dmi01-pittsfield-rtr01
@@ -4307,7 +4307,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/845/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 7
       name: dmi01-pittsfield-rtr01
       display: dmi01-pittsfield-rtr01
@@ -4346,7 +4346,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#9'
       url: http://localhost:8041/api/dcim/cables/9/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 8
       name: dmi01-rochester-rtr01
       display: dmi01-rochester-rtr01
@@ -4408,7 +4408,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#28'
       url: http://localhost:8041/api/dcim/cables/28/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 8
       name: dmi01-rochester-rtr01
       display: dmi01-rochester-rtr01
@@ -4463,7 +4463,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#49'
       url: http://localhost:8041/api/dcim/cables/49/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 8
       name: dmi01-rochester-rtr01
       display: dmi01-rochester-rtr01
@@ -4479,7 +4479,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#49'
         url: http://localhost:8041/api/dcim/cables/49/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 21
         name: dmi01-rochster-sw01
         display: dmi01-rochster-sw01
@@ -4498,7 +4498,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/1
       display: GigabitEthernet1/0/1
       url: http://localhost:8041/api/dcim/interfaces/527/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 21
         name: dmi01-rochster-sw01
         display: dmi01-rochster-sw01
@@ -4537,7 +4537,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#50'
       url: http://localhost:8041/api/dcim/cables/50/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 8
       name: dmi01-rochester-rtr01
       display: dmi01-rochester-rtr01
@@ -4553,7 +4553,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#50'
         url: http://localhost:8041/api/dcim/cables/50/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 21
         name: dmi01-rochster-sw01
         display: dmi01-rochster-sw01
@@ -4572,7 +4572,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/2
       display: GigabitEthernet1/0/2
       url: http://localhost:8041/api/dcim/interfaces/528/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 21
         name: dmi01-rochster-sw01
         display: dmi01-rochster-sw01
@@ -4607,7 +4607,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/96/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 8
       name: dmi01-rochester-rtr01
       display: dmi01-rochester-rtr01
@@ -4642,7 +4642,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/97/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 8
       name: dmi01-rochester-rtr01
       display: dmi01-rochester-rtr01
@@ -4677,7 +4677,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/98/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 8
       name: dmi01-rochester-rtr01
       display: dmi01-rochester-rtr01
@@ -4712,7 +4712,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/99/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 8
       name: dmi01-rochester-rtr01
       display: dmi01-rochester-rtr01
@@ -4747,7 +4747,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/100/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 8
       name: dmi01-rochester-rtr01
       display: dmi01-rochester-rtr01
@@ -4782,7 +4782,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/101/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 8
       name: dmi01-rochester-rtr01
       display: dmi01-rochester-rtr01
@@ -4817,7 +4817,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/102/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 8
       name: dmi01-rochester-rtr01
       display: dmi01-rochester-rtr01
@@ -4852,7 +4852,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/103/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 8
       name: dmi01-rochester-rtr01
       display: dmi01-rochester-rtr01
@@ -4887,7 +4887,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/104/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 8
       name: dmi01-rochester-rtr01
       display: dmi01-rochester-rtr01
@@ -4922,7 +4922,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/847/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 8
       name: dmi01-rochester-rtr01
       display: dmi01-rochester-rtr01
@@ -4961,7 +4961,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#3'
       url: http://localhost:8041/api/dcim/cables/3/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 9
       name: dmi01-scranton-rtr01
       display: dmi01-scranton-rtr01
@@ -5023,7 +5023,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#29'
       url: http://localhost:8041/api/dcim/cables/29/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 9
       name: dmi01-scranton-rtr01
       display: dmi01-scranton-rtr01
@@ -5078,7 +5078,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#51'
       url: http://localhost:8041/api/dcim/cables/51/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 9
       name: dmi01-scranton-rtr01
       display: dmi01-scranton-rtr01
@@ -5094,7 +5094,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#51'
         url: http://localhost:8041/api/dcim/cables/51/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 22
         name: dmi01-scranton-sw01
         display: dmi01-scranton-sw01
@@ -5113,7 +5113,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/1
       display: GigabitEthernet1/0/1
       url: http://localhost:8041/api/dcim/interfaces/578/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 22
         name: dmi01-scranton-sw01
         display: dmi01-scranton-sw01
@@ -5152,7 +5152,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#52'
       url: http://localhost:8041/api/dcim/cables/52/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 9
       name: dmi01-scranton-rtr01
       display: dmi01-scranton-rtr01
@@ -5168,7 +5168,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#52'
         url: http://localhost:8041/api/dcim/cables/52/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 22
         name: dmi01-scranton-sw01
         display: dmi01-scranton-sw01
@@ -5187,7 +5187,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/2
       display: GigabitEthernet1/0/2
       url: http://localhost:8041/api/dcim/interfaces/579/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 22
         name: dmi01-scranton-sw01
         display: dmi01-scranton-sw01
@@ -5222,7 +5222,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/109/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 9
       name: dmi01-scranton-rtr01
       display: dmi01-scranton-rtr01
@@ -5257,7 +5257,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/110/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 9
       name: dmi01-scranton-rtr01
       display: dmi01-scranton-rtr01
@@ -5292,7 +5292,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/111/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 9
       name: dmi01-scranton-rtr01
       display: dmi01-scranton-rtr01
@@ -5327,7 +5327,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/112/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 9
       name: dmi01-scranton-rtr01
       display: dmi01-scranton-rtr01
@@ -5362,7 +5362,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/113/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 9
       name: dmi01-scranton-rtr01
       display: dmi01-scranton-rtr01
@@ -5397,7 +5397,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/114/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 9
       name: dmi01-scranton-rtr01
       display: dmi01-scranton-rtr01
@@ -5432,7 +5432,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/115/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 9
       name: dmi01-scranton-rtr01
       display: dmi01-scranton-rtr01
@@ -5467,7 +5467,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/116/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 9
       name: dmi01-scranton-rtr01
       display: dmi01-scranton-rtr01
@@ -5502,7 +5502,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/117/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 9
       name: dmi01-scranton-rtr01
       display: dmi01-scranton-rtr01
@@ -5537,7 +5537,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/849/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 9
       name: dmi01-scranton-rtr01
       display: dmi01-scranton-rtr01
@@ -5576,7 +5576,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#2'
       url: http://localhost:8041/api/dcim/cables/2/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 10
       name: dmi01-stamford-rtr01
       display: dmi01-stamford-rtr01
@@ -5638,7 +5638,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#30'
       url: http://localhost:8041/api/dcim/cables/30/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 10
       name: dmi01-stamford-rtr01
       display: dmi01-stamford-rtr01
@@ -5693,7 +5693,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#53'
       url: http://localhost:8041/api/dcim/cables/53/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 10
       name: dmi01-stamford-rtr01
       display: dmi01-stamford-rtr01
@@ -5709,7 +5709,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#53'
         url: http://localhost:8041/api/dcim/cables/53/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 23
         name: dmi01-stamford-sw01
         display: dmi01-stamford-sw01
@@ -5728,7 +5728,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/1
       display: GigabitEthernet1/0/1
       url: http://localhost:8041/api/dcim/interfaces/629/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 23
         name: dmi01-stamford-sw01
         display: dmi01-stamford-sw01
@@ -5767,7 +5767,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#54'
       url: http://localhost:8041/api/dcim/cables/54/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 10
       name: dmi01-stamford-rtr01
       display: dmi01-stamford-rtr01
@@ -5783,7 +5783,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#54'
         url: http://localhost:8041/api/dcim/cables/54/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 23
         name: dmi01-stamford-sw01
         display: dmi01-stamford-sw01
@@ -5802,7 +5802,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/2
       display: GigabitEthernet1/0/2
       url: http://localhost:8041/api/dcim/interfaces/630/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 23
         name: dmi01-stamford-sw01
         display: dmi01-stamford-sw01
@@ -5837,7 +5837,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/122/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 10
       name: dmi01-stamford-rtr01
       display: dmi01-stamford-rtr01
@@ -5872,7 +5872,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/123/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 10
       name: dmi01-stamford-rtr01
       display: dmi01-stamford-rtr01
@@ -5907,7 +5907,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/124/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 10
       name: dmi01-stamford-rtr01
       display: dmi01-stamford-rtr01
@@ -5942,7 +5942,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/125/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 10
       name: dmi01-stamford-rtr01
       display: dmi01-stamford-rtr01
@@ -5977,7 +5977,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/126/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 10
       name: dmi01-stamford-rtr01
       display: dmi01-stamford-rtr01
@@ -6012,7 +6012,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/127/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 10
       name: dmi01-stamford-rtr01
       display: dmi01-stamford-rtr01
@@ -6047,7 +6047,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/128/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 10
       name: dmi01-stamford-rtr01
       display: dmi01-stamford-rtr01
@@ -6082,7 +6082,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/129/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 10
       name: dmi01-stamford-rtr01
       display: dmi01-stamford-rtr01
@@ -6117,7 +6117,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/130/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 10
       name: dmi01-stamford-rtr01
       display: dmi01-stamford-rtr01
@@ -6152,7 +6152,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/851/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 10
       name: dmi01-stamford-rtr01
       display: dmi01-stamford-rtr01
@@ -6191,7 +6191,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#6'
       url: http://localhost:8041/api/dcim/cables/6/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 11
       name: dmi01-syracuse-rtr01
       display: dmi01-syracuse-rtr01
@@ -6253,7 +6253,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#31'
       url: http://localhost:8041/api/dcim/cables/31/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 11
       name: dmi01-syracuse-rtr01
       display: dmi01-syracuse-rtr01
@@ -6308,7 +6308,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#55'
       url: http://localhost:8041/api/dcim/cables/55/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 11
       name: dmi01-syracuse-rtr01
       display: dmi01-syracuse-rtr01
@@ -6324,7 +6324,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#55'
         url: http://localhost:8041/api/dcim/cables/55/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 24
         name: dmi01-syracuse-sw01
         display: dmi01-syracuse-sw01
@@ -6343,7 +6343,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/1
       display: GigabitEthernet1/0/1
       url: http://localhost:8041/api/dcim/interfaces/680/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 24
         name: dmi01-syracuse-sw01
         display: dmi01-syracuse-sw01
@@ -6382,7 +6382,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#56'
       url: http://localhost:8041/api/dcim/cables/56/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 11
       name: dmi01-syracuse-rtr01
       display: dmi01-syracuse-rtr01
@@ -6398,7 +6398,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#56'
         url: http://localhost:8041/api/dcim/cables/56/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 24
         name: dmi01-syracuse-sw01
         display: dmi01-syracuse-sw01
@@ -6417,7 +6417,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/2
       display: GigabitEthernet1/0/2
       url: http://localhost:8041/api/dcim/interfaces/681/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 24
         name: dmi01-syracuse-sw01
         display: dmi01-syracuse-sw01
@@ -6452,7 +6452,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/135/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 11
       name: dmi01-syracuse-rtr01
       display: dmi01-syracuse-rtr01
@@ -6487,7 +6487,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/136/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 11
       name: dmi01-syracuse-rtr01
       display: dmi01-syracuse-rtr01
@@ -6522,7 +6522,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/137/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 11
       name: dmi01-syracuse-rtr01
       display: dmi01-syracuse-rtr01
@@ -6557,7 +6557,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/138/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 11
       name: dmi01-syracuse-rtr01
       display: dmi01-syracuse-rtr01
@@ -6592,7 +6592,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/139/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 11
       name: dmi01-syracuse-rtr01
       display: dmi01-syracuse-rtr01
@@ -6627,7 +6627,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/140/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 11
       name: dmi01-syracuse-rtr01
       display: dmi01-syracuse-rtr01
@@ -6662,7 +6662,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/141/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 11
       name: dmi01-syracuse-rtr01
       display: dmi01-syracuse-rtr01
@@ -6697,7 +6697,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/142/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 11
       name: dmi01-syracuse-rtr01
       display: dmi01-syracuse-rtr01
@@ -6732,7 +6732,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/143/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 11
       name: dmi01-syracuse-rtr01
       display: dmi01-syracuse-rtr01
@@ -6767,7 +6767,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/853/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 11
       name: dmi01-syracuse-rtr01
       display: dmi01-syracuse-rtr01
@@ -6806,7 +6806,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#13'
       url: http://localhost:8041/api/dcim/cables/13/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 12
       name: dmi01-utica-rtr01
       display: dmi01-utica-rtr01
@@ -6868,7 +6868,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#32'
       url: http://localhost:8041/api/dcim/cables/32/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 12
       name: dmi01-utica-rtr01
       display: dmi01-utica-rtr01
@@ -6923,7 +6923,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#57'
       url: http://localhost:8041/api/dcim/cables/57/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 12
       name: dmi01-utica-rtr01
       display: dmi01-utica-rtr01
@@ -6939,7 +6939,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#57'
         url: http://localhost:8041/api/dcim/cables/57/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 25
         name: dmi01-utica-sw01
         display: dmi01-utica-sw01
@@ -6958,7 +6958,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/1
       display: GigabitEthernet1/0/1
       url: http://localhost:8041/api/dcim/interfaces/731/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 25
         name: dmi01-utica-sw01
         display: dmi01-utica-sw01
@@ -6997,7 +6997,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#58'
       url: http://localhost:8041/api/dcim/cables/58/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 12
       name: dmi01-utica-rtr01
       display: dmi01-utica-rtr01
@@ -7013,7 +7013,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#58'
         url: http://localhost:8041/api/dcim/cables/58/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 25
         name: dmi01-utica-sw01
         display: dmi01-utica-sw01
@@ -7032,7 +7032,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/2
       display: GigabitEthernet1/0/2
       url: http://localhost:8041/api/dcim/interfaces/732/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 25
         name: dmi01-utica-sw01
         display: dmi01-utica-sw01
@@ -7067,7 +7067,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/148/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 12
       name: dmi01-utica-rtr01
       display: dmi01-utica-rtr01
@@ -7102,7 +7102,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/149/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 12
       name: dmi01-utica-rtr01
       display: dmi01-utica-rtr01
@@ -7137,7 +7137,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/150/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 12
       name: dmi01-utica-rtr01
       display: dmi01-utica-rtr01
@@ -7172,7 +7172,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/151/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 12
       name: dmi01-utica-rtr01
       display: dmi01-utica-rtr01
@@ -7207,7 +7207,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/152/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 12
       name: dmi01-utica-rtr01
       display: dmi01-utica-rtr01
@@ -7242,7 +7242,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/153/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 12
       name: dmi01-utica-rtr01
       display: dmi01-utica-rtr01
@@ -7277,7 +7277,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/154/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 12
       name: dmi01-utica-rtr01
       display: dmi01-utica-rtr01
@@ -7312,7 +7312,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/155/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 12
       name: dmi01-utica-rtr01
       display: dmi01-utica-rtr01
@@ -7347,7 +7347,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/156/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 12
       name: dmi01-utica-rtr01
       display: dmi01-utica-rtr01
@@ -7382,7 +7382,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/855/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 12
       name: dmi01-utica-rtr01
       display: dmi01-utica-rtr01
@@ -7421,7 +7421,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#1'
       url: http://localhost:8041/api/dcim/cables/1/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 13
       name: dmi01-yonkers-rtr01
       display: dmi01-yonkers-rtr01
@@ -7483,7 +7483,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#33'
       url: http://localhost:8041/api/dcim/cables/33/
     cable_end: B
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 13
       name: dmi01-yonkers-rtr01
       display: dmi01-yonkers-rtr01
@@ -7538,7 +7538,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#59'
       url: http://localhost:8041/api/dcim/cables/59/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 13
       name: dmi01-yonkers-rtr01
       display: dmi01-yonkers-rtr01
@@ -7554,7 +7554,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#59'
         url: http://localhost:8041/api/dcim/cables/59/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 26
         name: dmi01-yonkers-sw01
         display: dmi01-yonkers-sw01
@@ -7573,7 +7573,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/1
       display: GigabitEthernet1/0/1
       url: http://localhost:8041/api/dcim/interfaces/782/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 26
         name: dmi01-yonkers-sw01
         display: dmi01-yonkers-sw01
@@ -7612,7 +7612,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       display: '#60'
       url: http://localhost:8041/api/dcim/cables/60/
     cable_end: A
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 13
       name: dmi01-yonkers-rtr01
       display: dmi01-yonkers-rtr01
@@ -7628,7 +7628,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
         label: ''
         display: '#60'
         url: http://localhost:8041/api/dcim/cables/60/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 26
         name: dmi01-yonkers-sw01
         display: dmi01-yonkers-sw01
@@ -7647,7 +7647,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
       name: GigabitEthernet1/0/2
       display: GigabitEthernet1/0/2
       url: http://localhost:8041/api/dcim/interfaces/783/
-      device: !!python/object:annetbox.v41.models.Entity
+      device: !!python/object:annetbox.v41.models.DeviceBrief
         id: 26
         name: dmi01-yonkers-sw01
         display: dmi01-yonkers-sw01
@@ -7682,7 +7682,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/161/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 13
       name: dmi01-yonkers-rtr01
       display: dmi01-yonkers-rtr01
@@ -7717,7 +7717,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/162/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 13
       name: dmi01-yonkers-rtr01
       display: dmi01-yonkers-rtr01
@@ -7752,7 +7752,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/163/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 13
       name: dmi01-yonkers-rtr01
       display: dmi01-yonkers-rtr01
@@ -7787,7 +7787,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/164/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 13
       name: dmi01-yonkers-rtr01
       display: dmi01-yonkers-rtr01
@@ -7822,7 +7822,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/165/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 13
       name: dmi01-yonkers-rtr01
       display: dmi01-yonkers-rtr01
@@ -7857,7 +7857,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/166/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 13
       name: dmi01-yonkers-rtr01
       display: dmi01-yonkers-rtr01
@@ -7892,7 +7892,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/167/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 13
       name: dmi01-yonkers-rtr01
       display: dmi01-yonkers-rtr01
@@ -7927,7 +7927,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/168/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 13
       name: dmi01-yonkers-rtr01
       display: dmi01-yonkers-rtr01
@@ -7962,7 +7962,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/169/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 13
       name: dmi01-yonkers-rtr01
       display: dmi01-yonkers-rtr01
@@ -7997,7 +7997,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     url: http://localhost:8041/api/dcim/interfaces/857/
     cable: null
     cable_end: ''
-    device: !!python/object:annetbox.v41.models.Entity
+    device: !!python/object:annetbox.v41.models.DeviceBrief
       id: 13
       name: dmi01-yonkers-rtr01
       display: dmi01-yonkers-rtr01

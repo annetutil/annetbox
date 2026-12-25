@@ -1,0 +1,80 @@
+# AUTO-GENERATED - DO NOT EDIT
+# This file is generated from definitions.yaml
+# To regenerate: python -m tests.integration.generate_fixtures
+
+definition:
+  id: dcim_device_unnamed_01
+  method: dcim_device
+  args:
+    device_id:
+      call: dcim_devices
+      args:
+        name__empty: true
+        limit: 1
+      extract: results[0].id
+call:
+  client_call: dcim_device
+  client_call_args: []
+  client_call_kwargs:
+    device_id: 74
+output: !!python/object:annetbox.v37.models.Device
+  id: 74
+  name: null
+  display: Panduit 48-Port Patch Panel (74)
+  url: http://localhost:8037/api/dcim/devices/74/
+  device_type: !!python/object:annetbox.v37.models.DeviceType
+    id: 10
+    manufacturer: !!python/object:annetbox.v37.models.EntityWithSlug
+      id: 12
+      name: Panduit
+      display: Panduit
+      url: http://localhost:8037/api/dcim/manufacturers/12/
+      slug: panduit
+    model: 48-Port Patch Panel
+    slug: 48-port-patch-panel
+  device_role: !!python/object:annetbox.v37.models.EntityWithSlug
+    id: 6
+    name: Patch Panel
+    display: Patch Panel
+    url: http://localhost:8037/api/dcim/device-roles/6/
+    slug: patch-panel
+  tenant: null
+  platform: null
+  serial: ''
+  asset_tag: null
+  site: !!python/object:annetbox.v37.models.EntityWithSlug
+    id: 2
+    name: DM-Akron
+    display: DM-Akron
+    url: http://localhost:8037/api/dcim/sites/2/
+    slug: dm-akron
+  location: null
+  rack: !!python/object:annetbox.v37.models.Entity
+    id: 1
+    name: Comms closet
+    display: Comms closet
+    url: http://localhost:8037/api/dcim/racks/1/
+  position: 11.0
+  face: !!python/object:annetbox.v37.models.Label
+    value: front
+    label: Front
+  status: !!python/object:annetbox.v37.models.Label
+    value: active
+    label: Active
+  primary_ip: null
+  primary_ip4: null
+  primary_ip6: null
+  tags: []
+  custom_fields: {}
+  created: 2020-12-30 00:00:00+00:00
+  last_updated: 2020-12-30 20:44:53.681000+00:00
+  comments: ''
+  cluster: null
+  config_context: {}
+  config_template: null
+  role: !!python/object:annetbox.v37.models.EntityWithSlug
+    id: 6
+    name: Patch Panel
+    display: Patch Panel
+    url: http://localhost:8037/api/dcim/device-roles/6/
+    slug: patch-panel

@@ -1,0 +1,48 @@
+# AUTO-GENERATED - DO NOT EDIT
+# Common data model made from expected.yaml
+# To regenerate: python -m tests.integration.generate_fixtures
+
+converter: annetbox.v41.views.convert_device
+output: !!python/object:annetbox.v41.views.NetboxDeviceV41
+  id: 74
+  name: null
+  url: http://localhost:8041/api/dcim/devices/74/
+  display: Panduit 48-Port Patch Panel (74)
+  device_type: !!python/object:annetbox.common.models.DeviceType
+    id: 10
+    manufacturer: !!python/object:annetbox.common.models.Entity
+      id: 12
+      name: Panduit
+    model: 48-Port Patch Panel
+  tenant: null
+  platform: null
+  serial: ''
+  asset_tag: null
+  site: !!python/object:annetbox.common.models.Entity
+    id: 2
+    name: DM-Akron
+  rack: !!python/object:annetbox.common.models.Entity
+    id: 1
+    name: Comms closet
+  position: 11.0
+  face: !!python/object:annetbox.common.models.Label
+    value: front
+    label: Front
+  status: !!python/object:annetbox.common.models.Label
+    value: active
+    label: Active
+  primary_ip: null
+  primary_ip4: null
+  primary_ip6: null
+  tags: []
+  custom_fields: {}
+  created: 2020-12-30 00:00:00+00:00
+  last_updated: 2020-12-30 20:44:53.681000+00:00
+  cluster: null
+  config_context: {}
+  config_template: null
+  interfaces: []
+  role: !!python/object:annetbox.common.models.EntityWithSlug
+    id: 6
+    name: Patch Panel
+    slug: patch-panel

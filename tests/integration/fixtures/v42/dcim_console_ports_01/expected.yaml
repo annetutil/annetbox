@@ -23,7 +23,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     display: con 0
     url: http://localhost:8042/api/dcim/console-ports/1/
     cable: null
-    device: !!python/object:annetbox.v42.models.Entity
+    device: !!python/object:annetbox.v42.models.DeviceBrief
       id: 1
       name: dmi01-akron-rtr01
       display: dmi01-akron-rtr01
@@ -44,7 +44,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     display: usb
     url: http://localhost:8042/api/dcim/console-ports/2/
     cable: null
-    device: !!python/object:annetbox.v42.models.Entity
+    device: !!python/object:annetbox.v42.models.DeviceBrief
       id: 1
       name: dmi01-akron-rtr01
       display: dmi01-akron-rtr01
@@ -65,7 +65,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     display: con 0
     url: http://localhost:8042/api/dcim/console-ports/3/
     cable: null
-    device: !!python/object:annetbox.v42.models.Entity
+    device: !!python/object:annetbox.v42.models.DeviceBrief
       id: 2
       name: dmi01-albany-rtr01
       display: dmi01-albany-rtr01
@@ -86,7 +86,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     display: usb
     url: http://localhost:8042/api/dcim/console-ports/4/
     cable: null
-    device: !!python/object:annetbox.v42.models.Entity
+    device: !!python/object:annetbox.v42.models.DeviceBrief
       id: 2
       name: dmi01-albany-rtr01
       display: dmi01-albany-rtr01
@@ -107,7 +107,7 @@ output: !!python/object:annetbox.base.models.PagingResponse
     display: con 0
     url: http://localhost:8042/api/dcim/console-ports/5/
     cable: null
-    device: !!python/object:annetbox.v42.models.Entity
+    device: !!python/object:annetbox.v42.models.DeviceBrief
       id: 3
       name: dmi01-binghamton-rtr01
       display: dmi01-binghamton-rtr01

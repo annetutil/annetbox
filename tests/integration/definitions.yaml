@@ -38,6 +38,46 @@ tests:
         args: {limit: 10}
         extract: results[0].id
 
+  # Devices may have no name: "name" is null in the API response
+  - id: dcim_all_devices_unnamed_01
+    method: dcim_all_devices
+    versions: ["v37", "v41", "v42"]
+    args:
+      name__empty: true
+      limit: 30
+
+  - id: dcim_all_devices_brief_unnamed_01
+    method: dcim_all_devices_brief
+    versions: ["v37", "v41", "v42"]
+    args:
+      name__empty: true
+      limit: 30
+
+  - id: dcim_device_unnamed_01
+    method: dcim_device
+    versions: ["v37", "v41", "v42"]
+    args:
+      device_id: !from_call
+        call: dcim_devices
+        args: {name__empty: true, limit: 1}
+        extract: results[0].id
+
+  # Components of a device without a name, "device.name" is null.
+  # 98 is such a switch in the demo data of every version.
+  - id: dcim_interfaces_unnamed_01
+    method: dcim_interfaces
+    versions: ["v37", "v41", "v42"]
+    args:
+      device_id: [98]
+      limit: 5
+
+  - id: dcim_console_ports_unnamed_01
+    method: dcim_console_ports
+    versions: ["v37", "v41", "v42"]
+    args:
+      device_id: [98]
+      limit: 5
+
   - id: dcim_console_port_01
     method: dcim_console_port
     versions: ["v37", "v41", "v42"]

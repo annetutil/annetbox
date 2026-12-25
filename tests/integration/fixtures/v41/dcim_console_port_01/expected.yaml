@@ -22,7 +22,7 @@ output: !!python/object:annetbox.v41.models.ConsolePort
   display: con 0
   url: http://localhost:8041/api/dcim/console-ports/1/
   cable: null
-  device: !!python/object:annetbox.v41.models.Entity
+  device: !!python/object:annetbox.v41.models.DeviceBrief
     id: 1
     name: dmi01-akron-rtr01
     display: dmi01-akron-rtr01

@@ -1,0 +1,86 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+    method: GET
+    uri: http://localhost:8037/api/dcim/devices/?limit=1&name__empty=True&offset=0
+  response:
+    body:
+      string: '{"count":22,"next":"http://localhost:8037/api/dcim/devices/?limit=1&name__empty=True&offset=1","previous":null,"results":[{"id":74,"url":"http://localhost:8037/api/dcim/devices/74/","display":"Panduit
+        48-Port Patch Panel (74)","name":null,"device_type":{"id":10,"url":"http://localhost:8037/api/dcim/device-types/10/","display":"48-Port
+        Patch Panel","manufacturer":{"id":12,"url":"http://localhost:8037/api/dcim/manufacturers/12/","display":"Panduit","name":"Panduit","slug":"panduit"},"model":"48-Port
+        Patch Panel","slug":"48-port-patch-panel"},"role":{"id":6,"url":"http://localhost:8037/api/dcim/device-roles/6/","display":"Patch
+        Panel","name":"Patch Panel","slug":"patch-panel"},"device_role":{"id":6,"url":"http://localhost:8037/api/dcim/device-roles/6/","display":"Patch
+        Panel","name":"Patch Panel","slug":"patch-panel"},"tenant":null,"platform":null,"serial":"","asset_tag":null,"site":{"id":2,"url":"http://localhost:8037/api/dcim/sites/2/","display":"DM-Akron","name":"DM-Akron","slug":"dm-akron"},"location":null,"rack":{"id":1,"url":"http://localhost:8037/api/dcim/racks/1/","display":"Comms
+        closet","name":"Comms closet"},"position":11.0,"face":{"value":"front","label":"Front"},"latitude":null,"longitude":null,"parent_device":null,"status":{"value":"active","label":"Active"},"airflow":null,"primary_ip":null,"primary_ip4":null,"primary_ip6":null,"oob_ip":null,"cluster":null,"virtual_chassis":null,"vc_position":null,"vc_priority":null,"description":"","comments":"","config_template":null,"config_context":{},"local_context_data":null,"tags":[],"custom_fields":{},"created":"2020-12-30T00:00:00Z","last_updated":"2020-12-30T20:44:53.681000Z","console_port_count":0,"console_server_port_count":0,"power_port_count":0,"power_outlet_count":0,"interface_count":0,"front_port_count":48,"rear_port_count":48,"device_bay_count":0,"module_bay_count":0,"inventory_item_count":0}]}'
+    headers:
+      Allow:
+      - GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS
+      Content-Length:
+      - '1887'
+      Content-Type:
+      - application/json
+      Cross-Origin-Opener-Policy:
+      - same-origin
+      Referrer-Policy:
+      - same-origin
+      Server:
+      - Unit/1.31.1
+      Vary:
+      - HX-Request, Cookie, origin
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+    status:
+      code: 200
+      message: OK
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+    method: GET
+    uri: http://localhost:8037/api/dcim/devices/74/
+  response:
+    body:
+      string: '{"id":74,"url":"http://localhost:8037/api/dcim/devices/74/","display":"Panduit
+        48-Port Patch Panel (74)","name":null,"device_type":{"id":10,"url":"http://localhost:8037/api/dcim/device-types/10/","display":"48-Port
+        Patch Panel","manufacturer":{"id":12,"url":"http://localhost:8037/api/dcim/manufacturers/12/","display":"Panduit","name":"Panduit","slug":"panduit"},"model":"48-Port
+        Patch Panel","slug":"48-port-patch-panel"},"role":{"id":6,"url":"http://localhost:8037/api/dcim/device-roles/6/","display":"Patch
+        Panel","name":"Patch Panel","slug":"patch-panel"},"device_role":{"id":6,"url":"http://localhost:8037/api/dcim/device-roles/6/","display":"Patch
+        Panel","name":"Patch Panel","slug":"patch-panel"},"tenant":null,"platform":null,"serial":"","asset_tag":null,"site":{"id":2,"url":"http://localhost:8037/api/dcim/sites/2/","display":"DM-Akron","name":"DM-Akron","slug":"dm-akron"},"location":null,"rack":{"id":1,"url":"http://localhost:8037/api/dcim/racks/1/","display":"Comms
+        closet","name":"Comms closet"},"position":11.0,"face":{"value":"front","label":"Front"},"latitude":null,"longitude":null,"parent_device":null,"status":{"value":"active","label":"Active"},"airflow":null,"primary_ip":null,"primary_ip4":null,"primary_ip6":null,"oob_ip":null,"cluster":null,"virtual_chassis":null,"vc_position":null,"vc_priority":null,"description":"","comments":"","config_template":null,"config_context":{},"local_context_data":null,"tags":[],"custom_fields":{},"created":"2020-12-30T00:00:00Z","last_updated":"2020-12-30T20:44:53.681000Z","console_port_count":0,"console_server_port_count":0,"power_port_count":0,"power_outlet_count":0,"interface_count":0,"front_port_count":48,"rear_port_count":48,"device_bay_count":0,"module_bay_count":0,"inventory_item_count":0}'
+    headers:
+      Allow:
+      - GET, PUT, PATCH, DELETE, HEAD, OPTIONS
+      Content-Length:
+      - '1763'
+      Content-Type:
+      - application/json
+      Cross-Origin-Opener-Policy:
+      - same-origin
+      Referrer-Policy:
+      - same-origin
+      Server:
+      - Unit/1.31.1
+      Vary:
+      - HX-Request, Cookie, origin
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+    status:
+      code: 200
+      message: OK
+version: 1

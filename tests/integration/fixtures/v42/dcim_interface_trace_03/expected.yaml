@@ -26,7 +26,7 @@ output:
       display: '#120'
       url: http://localhost:8042/api/dcim/cables/120/
     name: xe-0/0/0
-    device: !!python/object:annetbox.v42.models.Entity
+    device: !!python/object:annetbox.v42.models.DeviceBrief
       id: 95
       name: ncsu118-distswitch1
       display: ncsu118-distswitch1
@@ -55,7 +55,7 @@ output:
       display: '#120'
       url: http://localhost:8042/api/dcim/cables/120/
     name: Port 1
-    device: !!python/object:annetbox.v42.models.Entity
+    device: !!python/object:annetbox.v42.models.DeviceBrief
       id: 92
       name: PP:MDF
       display: PP:MDF
@@ -75,7 +75,7 @@ output:
       display: '#92'
       url: http://localhost:8042/api/dcim/cables/92/
     name: Rear Splice
-    device: !!python/object:annetbox.v42.models.Entity
+    device: !!python/object:annetbox.v42.models.DeviceBrief
       id: 92
       name: PP:MDF
       display: PP:MDF
@@ -153,7 +153,7 @@ output:
       display: '#91'
       url: http://localhost:8042/api/dcim/cables/91/
     name: Rear Splice
-    device: !!python/object:annetbox.v42.models.Entity
+    device: !!python/object:annetbox.v42.models.DeviceBrief
       id: 89
       name: PP:B118
       display: PP:B118
@@ -173,7 +173,7 @@ output:
       display: '#108'
       url: http://localhost:8042/api/dcim/cables/108/
     name: Port 1
-    device: !!python/object:annetbox.v42.models.Entity
+    device: !!python/object:annetbox.v42.models.DeviceBrief
       id: 89
       name: PP:B118
       display: PP:B118
@@ -202,7 +202,7 @@ output:
       display: '#108'
       url: http://localhost:8042/api/dcim/cables/108/
     name: xe-0/0/2
-    device: !!python/object:annetbox.v42.models.Entity
+    device: !!python/object:annetbox.v42.models.DeviceBrief
       id: 96
       name: ncsu-coreswitch1
       display: ncsu-coreswitch1

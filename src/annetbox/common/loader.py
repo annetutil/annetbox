@@ -70,8 +70,11 @@ class NetboxLoader(
         self, query: dict[str, list[str]] | None = None,
     ) -> list[str]:
         query = query or {}
+        # a device may have no name, there is no fqdn to list for it
         return [
-            d.name for d in self.client.dcim_all_devices_brief(**query).results
+            d.name
+            for d in self.client.dcim_all_devices_brief(**query).results
+            if d.name is not None
         ]
 
     def list_devices(self, query: dict[str, list[str]]) -> list[_DeviceT]:

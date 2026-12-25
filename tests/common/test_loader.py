@@ -241,3 +241,13 @@ def test_legacy_methods_call_the_client(version, method):
     else:
         expected = (arguments, {})
     assert calls == [expected]
+
+
+def test_unnamed_devices(version):
+    """A device may have no name: there is no fqdn for it in the list."""
+    devices = recorded(version.name, "dcim_all_devices_unnamed_01")
+    assert devices
+    assert all(d.name is None for d in devices)
+    loader = make_loader(version, devices=devices)
+    assert [d.name for d in loader.list_devices({})] == [None] * len(devices)
+    assert loader.list_fqdns() == []

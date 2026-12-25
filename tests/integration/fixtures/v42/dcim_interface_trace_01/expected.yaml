@@ -26,7 +26,7 @@ output:
       display: '#23'
       url: http://localhost:8042/api/dcim/cables/23/
     name: GigabitEthernet0/0/1
-    device: !!python/object:annetbox.v42.models.Entity
+    device: !!python/object:annetbox.v42.models.DeviceBrief
       id: 3
       name: dmi01-binghamton-rtr01
       display: dmi01-binghamton-rtr01

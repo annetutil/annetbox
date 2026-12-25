@@ -1,0 +1,48 @@
+interactions:
+- request:
+    body: null
+    headers:
+      Accept:
+      - '*/*'
+      Accept-Encoding:
+      - gzip, deflate, zstd
+      Connection:
+      - keep-alive
+    method: GET
+    uri: http://localhost:8037/api/dcim/interfaces/?device_id=98&limit=5&offset=0
+  response:
+    body:
+      string: '{"count":55,"next":"http://localhost:8037/api/dcim/interfaces/?device_id=98&limit=5&offset=5","previous":null,"results":[{"id":1114,"url":"http://localhost:8037/api/dcim/interfaces/1114/","display":"et-1/0/48","device":{"id":98,"url":"http://localhost:8037/api/dcim/devices/98/","display":"r105-torsw:1
+        (98)","name":null},"vdcs":[],"module":null,"name":"et-1/0/48","label":"","type":{"value":"40gbase-x-qsfpp","label":"QSFP+
+        (40GE)"},"enabled":true,"parent":null,"bridge":null,"lag":null,"mtu":null,"mac_address":null,"speed":null,"duplex":null,"wwn":null,"mgmt_only":false,"description":"","mode":null,"rf_role":null,"rf_channel":null,"poe_mode":null,"poe_type":null,"rf_channel_frequency":null,"rf_channel_width":null,"tx_power":null,"untagged_vlan":null,"tagged_vlans":[],"mark_connected":false,"cable":null,"cable_end":"","wireless_link":null,"link_peers":[],"link_peers_type":null,"wireless_lans":[],"vrf":null,"l2vpn_termination":null,"connected_endpoints":null,"connected_endpoints_type":null,"connected_endpoints_reachable":null,"tags":[],"custom_fields":{},"created":"2021-12-30T00:00:00Z","last_updated":"2021-12-30T16:21:50.210000Z","count_ipaddresses":0,"count_fhrp_groups":0,"_occupied":false},{"id":1115,"url":"http://localhost:8037/api/dcim/interfaces/1115/","display":"et-1/0/49","device":{"id":98,"url":"http://localhost:8037/api/dcim/devices/98/","display":"r105-torsw:1
+        (98)","name":null},"vdcs":[],"module":null,"name":"et-1/0/49","label":"","type":{"value":"40gbase-x-qsfpp","label":"QSFP+
+        (40GE)"},"enabled":true,"parent":null,"bridge":null,"lag":null,"mtu":null,"mac_address":null,"speed":null,"duplex":null,"wwn":null,"mgmt_only":false,"description":"","mode":null,"rf_role":null,"rf_channel":null,"poe_mode":null,"poe_type":null,"rf_channel_frequency":null,"rf_channel_width":null,"tx_power":null,"untagged_vlan":null,"tagged_vlans":[],"mark_connected":false,"cable":null,"cable_end":"","wireless_link":null,"link_peers":[],"link_peers_type":null,"wireless_lans":[],"vrf":null,"l2vpn_termination":null,"connected_endpoints":null,"connected_endpoints_type":null,"connected_endpoints_reachable":null,"tags":[],"custom_fields":{},"created":"2021-12-30T00:00:00Z","last_updated":"2021-12-30T16:21:50.344000Z","count_ipaddresses":0,"count_fhrp_groups":0,"_occupied":false},{"id":1116,"url":"http://localhost:8037/api/dcim/interfaces/1116/","display":"et-1/0/50","device":{"id":98,"url":"http://localhost:8037/api/dcim/devices/98/","display":"r105-torsw:1
+        (98)","name":null},"vdcs":[],"module":null,"name":"et-1/0/50","label":"","type":{"value":"40gbase-x-qsfpp","label":"QSFP+
+        (40GE)"},"enabled":true,"parent":null,"bridge":null,"lag":null,"mtu":null,"mac_address":null,"speed":null,"duplex":null,"wwn":null,"mgmt_only":false,"description":"","mode":null,"rf_role":null,"rf_channel":null,"poe_mode":null,"poe_type":null,"rf_channel_frequency":null,"rf_channel_width":null,"tx_power":null,"untagged_vlan":null,"tagged_vlans":[],"mark_connected":false,"cable":null,"cable_end":"","wireless_link":null,"link_peers":[],"link_peers_type":null,"wireless_lans":[],"vrf":null,"l2vpn_termination":null,"connected_endpoints":null,"connected_endpoints_type":null,"connected_endpoints_reachable":null,"tags":[],"custom_fields":{},"created":"2021-12-30T00:00:00Z","last_updated":"2021-12-30T16:21:50.474000Z","count_ipaddresses":0,"count_fhrp_groups":0,"_occupied":false},{"id":1117,"url":"http://localhost:8037/api/dcim/interfaces/1117/","display":"et-1/0/51","device":{"id":98,"url":"http://localhost:8037/api/dcim/devices/98/","display":"r105-torsw:1
+        (98)","name":null},"vdcs":[],"module":null,"name":"et-1/0/51","label":"","type":{"value":"40gbase-x-qsfpp","label":"QSFP+
+        (40GE)"},"enabled":true,"parent":null,"bridge":null,"lag":null,"mtu":null,"mac_address":null,"speed":null,"duplex":null,"wwn":null,"mgmt_only":false,"description":"","mode":null,"rf_role":null,"rf_channel":null,"poe_mode":null,"poe_type":null,"rf_channel_frequency":null,"rf_channel_width":null,"tx_power":null,"untagged_vlan":null,"tagged_vlans":[],"mark_connected":false,"cable":null,"cable_end":"","wireless_link":null,"link_peers":[],"link_peers_type":null,"wireless_lans":[],"vrf":null,"l2vpn_termination":null,"connected_endpoints":null,"connected_endpoints_type":null,"connected_endpoints_reachable":null,"tags":[],"custom_fields":{},"created":"2021-12-30T00:00:00Z","last_updated":"2021-12-30T16:21:50.602000Z","count_ipaddresses":0,"count_fhrp_groups":0,"_occupied":false},{"id":1118,"url":"http://localhost:8037/api/dcim/interfaces/1118/","display":"et-1/0/52","device":{"id":98,"url":"http://localhost:8037/api/dcim/devices/98/","display":"r105-torsw:1
+        (98)","name":null},"vdcs":[],"module":null,"name":"et-1/0/52","label":"","type":{"value":"40gbase-x-qsfpp","label":"QSFP+
+        (40GE)"},"enabled":true,"parent":null,"bridge":null,"lag":null,"mtu":null,"mac_address":null,"speed":null,"duplex":null,"wwn":null,"mgmt_only":false,"description":"","mode":null,"rf_role":null,"rf_channel":null,"poe_mode":null,"poe_type":null,"rf_channel_frequency":null,"rf_channel_width":null,"tx_power":null,"untagged_vlan":null,"tagged_vlans":[],"mark_connected":false,"cable":null,"cable_end":"","wireless_link":null,"link_peers":[],"link_peers_type":null,"wireless_lans":[],"vrf":null,"l2vpn_termination":null,"connected_endpoints":null,"connected_endpoints_type":null,"connected_endpoints_reachable":null,"tags":[],"custom_fields":{},"created":"2021-12-30T00:00:00Z","last_updated":"2021-12-30T16:21:50.731000Z","count_ipaddresses":0,"count_fhrp_groups":0,"_occupied":false}]}'
+    headers:
+      Allow:
+      - GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS, TRACE
+      Content-Length:
+      - '5552'
+      Content-Type:
+      - application/json
+      Cross-Origin-Opener-Policy:
+      - same-origin
+      Referrer-Policy:
+      - same-origin
+      Server:
+      - Unit/1.31.1
+      Vary:
+      - HX-Request, Cookie, origin
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+    status:
+      code: 200
+      message: OK
+version: 1

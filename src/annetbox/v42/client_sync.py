@@ -13,7 +13,7 @@ from .models import (
     Circuit,
     ConsolePort,
     Device,
-    Entity,
+    DeviceBrief,
     FHRPGroup,
     FHRPGroupAssignmentBrief,
     Interface,
@@ -195,7 +195,7 @@ class NetboxV42(BaseNetboxClient):
         location_id: list[int] | None = None,
         limit: int = 20,
         offset: int = 0,
-    ) -> PagingResponse[Entity]:
+    ) -> PagingResponse[DeviceBrief]:
         pass
 
     dcim_all_devices_brief = collect(dcim_devices_brief)

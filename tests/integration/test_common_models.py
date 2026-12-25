@@ -105,12 +105,21 @@ def common_fields(obj: Any) -> list[str]:
     return [f.name for f in dataclasses.fields(obj)]
 
 
+def version_specific(obj: Any) -> set[str]:
+    """The fields of the object that are not the same in every NetBox."""
+    if isinstance(obj, common.Vrf):
+        return {"description"}  # there is no VRF description in 3.7
+    if isinstance(obj, common.NetboxDevice) and obj.name is None:
+        # NetBox makes up the display of an unnamed device on its own,
+        # 3.7 adds the id to it
+        return {"display"}
+    return set()
+
+
 def plain(obj: Any) -> Any:
     """Plain representation of an object, without version specific details."""
     if dataclasses.is_dataclass(obj):
-        skip = set()
-        if isinstance(obj, common.Vrf):
-            skip.add("description")  # there is no VRF description in 3.7
+        skip = version_specific(obj)
         return {
             name: plain(getattr(obj, name))
             for name in common_fields(obj)
@@ -132,7 +141,10 @@ def common_view(obj: Any, converter: str) -> dict[str, Any]:
         if f.name not in INSTANCE_SPECIFIC
     ]
     names += SAME_MEANING.get(converter, [])
-    return {name: plain(getattr(obj, name)) for name in names}
+    skip = version_specific(obj)
+    return {
+        name: plain(getattr(obj, name)) for name in names if name not in skip
+    }
 
 
 # These record the first object of a list, which is not the same object
